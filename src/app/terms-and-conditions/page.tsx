@@ -5,14 +5,14 @@ import { COMPANY_INFO } from "@/data/company";
 import { BreadcrumbSchema } from "@/components/seo/BreadcrumbSchema";
 
 export const metadata: Metadata = {
-  title: "Terms and Conditions | Blue Sphere Facilities Management FZCO",
+  title: "Terms & Conditions of Service",
   description:
     "Terms and conditions of website use and commercial engagement for Blue Sphere Facilities Management – FZCO, Dubai, UAE.",
   alternates: {
     canonical: "/terms-and-conditions/",
   },
   openGraph: {
-    title: "Terms and Conditions | Blue Sphere Facilities Management FZCO",
+    title: "Terms & Conditions of Service",
     description:
       "Terms and conditions of website use and commercial engagement for Blue Sphere Facilities Management – FZCO, Dubai, UAE.",
     url: `${COMPANY_INFO.contact.websiteUrl}/terms-and-conditions/`,

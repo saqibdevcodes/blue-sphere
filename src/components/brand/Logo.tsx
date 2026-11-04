@@ -53,7 +53,7 @@ export function Logo({
       <div className="relative flex items-center">
         <Image
           src={isLight ? "/logo-horizontal-light.png" : "/logo-horizontal.png"}
-          alt="BLUE SPHERE FACILITIES MANAGEMENT – FZCO"
+          alt="Blue Sphere Facilities Management FZCO - Dubai UAE"
           width={631}
           height={120}
           priority

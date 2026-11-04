@@ -13,21 +13,21 @@ import { COMPANY_INFO } from "@/data/company";
 import { BreadcrumbSchema } from "@/components/seo/BreadcrumbSchema";
 
 export const metadata: Metadata = {
-  title: "Careers & Talent Opportunities | Blue Sphere Facilities Management",
+  title: "Careers & Talent Opportunities in FM",
   description:
     "Build your career with Blue Sphere Facilities Management – FZCO in Dubai. Join professionals dedicated to operational excellence, integrity, safety, and facility performance.",
   alternates: {
     canonical: "/careers/",
   },
   openGraph: {
-    title: "Careers & Talent Opportunities | Blue Sphere Dubai",
+    title: "Careers & Talent Opportunities in FM",
     description:
       "Build your career with Blue Sphere Facilities Management – FZCO in Dubai. Join our team dedicated to facility performance and governance.",
     url: `${COMPANY_INFO.contact.websiteUrl}/careers/`,
     type: "website",
     images: [
       {
-        url: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&h=630&q=80",
+        url: "/images/dubai-facility-management-careers-team.jpg",
         width: 1200,
         height: 630,
         alt: "Careers at Blue Sphere Facilities Management Dubai",
@@ -36,11 +36,11 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Careers & Talent Opportunities | Blue Sphere Dubai",
+    title: "Careers & Talent Opportunities in FM",
     description:
       "Join Blue Sphere Facilities Management – FZCO in Dubai.",
     images: [
-      "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&h=630&q=80",
+      "/images/dubai-facility-management-careers-team.jpg",
     ],
   },
 };

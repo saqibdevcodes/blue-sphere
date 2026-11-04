@@ -17,7 +17,7 @@ export function SectorCard({ sector }: SectorCardProps) {
       {/* Background Image */}
       <Image
         src={sector.image}
-        alt={`${sector.name} environments`}
+        alt={`${sector.name} Facility Management & Operations Dubai UAE`}
         fill
         sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
         className="object-cover object-center transition-transform duration-700 group-hover:scale-105"

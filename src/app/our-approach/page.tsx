@@ -1,6 +1,5 @@
 import React from "react";
 import { Metadata } from "next";
-import Link from "next/link";
 import {
   Compass,
   SearchCheck,
@@ -9,8 +8,6 @@ import {
   Eye,
   RefreshCw,
   CheckCircle2,
-  ArrowRight,
-  ShieldCheck
 } from "lucide-react";
 import { PageHero } from "@/components/common/PageHero";
 import { SectionHeading } from "@/components/common/SectionHeading";
@@ -19,21 +16,21 @@ import { COMPANY_INFO } from "@/data/company";
 import { BreadcrumbSchema } from "@/components/seo/BreadcrumbSchema";
 
 export const metadata: Metadata = {
-  title: "Our Management Methodology | Blue Sphere Facilities Management",
+  title: "Our 6-Stage Facility Management Methodology",
   description:
     "Explore Blue Sphere's structured 6-step facility management methodology: from discovery and audit to strategic planning, operational governance, and continuous performance enhancement in Dubai.",
   alternates: {
     canonical: "/our-approach/",
   },
   openGraph: {
-    title: "Our Management Methodology | Blue Sphere Dubai",
+    title: "Our 6-Stage Facility Management Methodology",
     description:
       "Explore Blue Sphere's structured 6-step facility management methodology: from discovery and audit to strategic planning, operational governance, and continuous performance enhancement in Dubai.",
     url: `${COMPANY_INFO.contact.websiteUrl}/our-approach/`,
     type: "website",
     images: [
       {
-        url: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&h=630&q=80",
+        url: "/images/dubai-facility-management-operations-methodology.jpg",
         width: 1200,
         height: 630,
         alt: "Blue Sphere Facility Management Methodology Dubai",
@@ -42,11 +39,11 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Our Management Methodology | Blue Sphere Dubai",
+    title: "Our 6-Stage Facility Management Methodology",
     description:
       "Structured 6-step facility management methodology bridging strategy with operational execution.",
     images: [
-      "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&h=630&q=80",
+      "/images/dubai-facility-management-operations-methodology.jpg",
     ],
   },
 };

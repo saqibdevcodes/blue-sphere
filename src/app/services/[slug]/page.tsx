@@ -8,7 +8,8 @@ import {
   ArrowRight,
   Phone,
   Mail,
-  ArrowUpRight
+  ArrowUpRight,
+  HelpCircle
 } from "lucide-react";
 import { PageHero } from "@/components/common/PageHero";
 import { SectionHeading } from "@/components/common/SectionHeading";
@@ -17,6 +18,7 @@ import { SERVICES_DATA } from "@/data/services";
 import { SECTORS_DATA } from "@/data/sectors";
 import { COMPANY_INFO } from "@/data/company";
 import { BreadcrumbSchema } from "@/components/seo/BreadcrumbSchema";
+import { FAQPageSchema } from "@/components/seo/FAQPageSchema";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -38,13 +40,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     };
   }
 
-  const pageUrl = `${COMPANY_INFO.contact.websiteUrl}/services/${service.slug}/`;
+  const pageUrl = COMPANY_INFO.contact.websiteUrl.replace(/\/+$/, "") + "/services/" + service.slug + "/";
 
   return {
     title: service.metaTitle,
     description: service.metaDescription,
     alternates: {
-      canonical: `/services/${service.slug}/`,
+      canonical: "/services/" + service.slug + "/",
     },
     openGraph: {
       title: service.metaTitle,
@@ -56,7 +58,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
           url: service.featuredImage,
           width: 1200,
           height: 630,
-          alt: service.title,
+          alt: service.title + " - Blue Sphere Dubai",
         },
       ],
     },
@@ -83,21 +85,21 @@ export default async function ServiceDetailPage({ params }: Props) {
   const serviceSchema = {
     "@context": "https://schema.org",
     "@type": "Service",
-    "@id": `${baseUrl}/services/${service.slug}/#service`,
+    "@id": baseUrl + "/services/" + service.slug + "/#service",
     name: service.title,
     description: service.heroSubtitle,
     provider: {
       "@type": "Organization",
       name: COMPANY_INFO.name,
-      url: `${baseUrl}/`,
-      logo: `${baseUrl}/logo.png`,
+      url: baseUrl + "/",
+      logo: baseUrl + "/logo.png",
     },
-    areaServed: {
-      "@type": "Country",
-      name: "United Arab Emirates",
-    },
-    serviceType: "Facility Management",
-    url: `${baseUrl}/services/${service.slug}/`,
+    areaServed: [
+      { "@type": "City", name: "Dubai" },
+      { "@type": "Country", name: "United Arab Emirates" },
+    ],
+    serviceType: service.title,
+    url: baseUrl + "/services/" + service.slug + "/",
   };
 
   return (
@@ -105,9 +107,10 @@ export default async function ServiceDetailPage({ params }: Props) {
       <BreadcrumbSchema
         items={[
           { name: "Services", url: "/services/" },
-          { name: service.title, url: `/services/${service.slug}/` },
+          { name: service.title, url: "/services/" + service.slug + "/" },
         ]}
       />
+      <FAQPageSchema faqs={service.faqs} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
@@ -133,7 +136,7 @@ export default async function ServiceDetailPage({ params }: Props) {
               <div className="relative h-[340px] sm:h-[440px] rounded-3xl overflow-hidden shadow-xl border border-black/[0.08]">
                 <Image
                   src={service.featuredImage}
-                  alt={service.title}
+                  alt={service.title + " - Blue Sphere Facilities Management Dubai"}
                   fill
                   priority
                   sizes="(max-width: 1024px) 100vw, 65vw"
@@ -145,7 +148,7 @@ export default async function ServiceDetailPage({ params }: Props) {
               <div className="p-8 sm:p-10 rounded-3xl bg-white border border-black/[0.06] shadow-sm space-y-4">
                 <SectionHeading
                   label="SERVICE OVERVIEW"
-                  heading={`Operational Discipline in ${service.title}`}
+                  heading={"Operational Discipline in " + service.title}
                 />
                 <div className="space-y-4 text-base sm:text-lg text-slate-600 leading-relaxed font-normal pt-2">
                   {service.overview.map((paragraph, idx) => (
@@ -216,26 +219,53 @@ export default async function ServiceDetailPage({ params }: Props) {
                   {SECTORS_DATA.map((sector) => (
                     <Link
                       key={sector.id}
-                      href={`/sectors/${sector.slug}`}
+                      href={"/sectors/" + sector.slug}
                       className="group p-4 rounded-2xl border border-black/[0.06] hover:border-black/20 hover:bg-slate-50 transition-all flex items-center justify-between"
                     >
                       <div className="space-y-0.5">
-                        <div className="text-sm font-bold text-slate-950 group-hover:text-blue-600 transition-colors">
+                        <span className="text-sm font-bold text-slate-900 group-hover:text-blue-600 transition-colors">
                           {sector.name}
-                        </div>
-                        <div className="text-xs text-slate-500 line-clamp-1 font-normal">
-                          {sector.oneSentenceDesc}
-                        </div>
+                        </span>
+                        <p className="text-xs text-slate-500 line-clamp-1">
+                          {sector.tagline}
+                        </p>
                       </div>
-                      <ArrowUpRight className="w-4 h-4 text-slate-400 group-hover:text-black shrink-0 ml-2" />
+                      <ArrowUpRight className="w-4 h-4 text-slate-400 group-hover:text-black group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform shrink-0" />
                     </Link>
                   ))}
                 </div>
               </div>
+
+              {/* Service Specific FAQ Section (AEO & LLM Extraction) */}
+              {service.faqs && service.faqs.length > 0 && (
+                <div className="p-8 sm:p-10 rounded-3xl bg-white border border-black/[0.06] shadow-sm space-y-6">
+                  <div className="flex items-center gap-2">
+                    <HelpCircle className="w-5 h-5 text-blue-600" />
+                    <h3 className="text-xl sm:text-2xl font-bold text-slate-950">
+                      Frequently Asked Questions: {service.title}
+                    </h3>
+                  </div>
+                  <div className="space-y-4">
+                    {service.faqs.map((faq, idx) => (
+                      <div
+                        key={idx}
+                        className="p-5 sm:p-6 rounded-2xl bg-slate-50/80 border border-black/[0.04] space-y-2"
+                      >
+                        <h4 className="text-base font-bold text-slate-950">
+                          {faq.q}
+                        </h4>
+                        <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
+                          {faq.a}
+                        </p>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
             </div>
 
             {/* Right 4 Columns: Sticky Sidebar */}
-            <div className="lg:col-span-4 space-y-6">
+            <div className="lg:col-span-4 space-y-8 lg:sticky lg:top-32">
               {/* Consultation Card (Agencee Dark Card) */}
               <div className="p-8 rounded-3xl bg-black text-white shadow-xl space-y-6">
                 <div className="space-y-2">
@@ -252,7 +282,8 @@ export default async function ServiceDetailPage({ params }: Props) {
 
                 <div className="space-y-2.5 pt-2">
                   <a
-                    href={`tel:${COMPANY_INFO.contact.telephoneRaw}`}
+                    href={"tel:" + COMPANY_INFO.contact.telephoneRaw}
+                    aria-label={"Call Blue Sphere Facilities Management at " + COMPANY_INFO.contact.telephone}
                     className="flex items-center gap-3 p-3.5 rounded-2xl bg-white/10 hover:bg-white/15 transition-colors text-sm font-semibold"
                   >
                     <Phone className="w-4 h-4 text-blue-400 shrink-0" />
@@ -260,7 +291,7 @@ export default async function ServiceDetailPage({ params }: Props) {
                   </a>
 
                   <a
-                    href={`mailto:${COMPANY_INFO.contact.email}`}
+                    href={"mailto:" + COMPANY_INFO.contact.email}
                     className="flex items-center gap-3 p-3.5 rounded-2xl bg-white/10 hover:bg-white/15 transition-colors text-xs font-semibold break-all"
                   >
                     <Mail className="w-4 h-4 text-blue-400 shrink-0" />
@@ -286,7 +317,7 @@ export default async function ServiceDetailPage({ params }: Props) {
                   {otherServices.map((other) => (
                     <li key={other.slug}>
                       <Link
-                        href={`/services/${other.slug}`}
+                        href={"/services/" + other.slug}
                         className="group flex items-center justify-between p-2.5 rounded-xl hover:bg-slate-50 text-sm font-semibold text-slate-700 hover:text-black transition-all"
                       >
                         <span className="line-clamp-1">{other.title}</span>

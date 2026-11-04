@@ -7,7 +7,6 @@ import {
   ShieldCheck, 
   Gauge, 
   Leaf, 
-  ArrowRight,
   ArrowUpRight
 } from "lucide-react";
 import { ServiceItem } from "@/data/services";

@@ -191,7 +191,7 @@ export function MobileNavigation({ isOpen, onClose }: MobileNavigationProps) {
           </Link>
 
           <div className="flex items-center justify-between text-xs text-slate-500 pt-2 px-1">
-            <a href={`tel:${COMPANY_INFO.contact.telephoneRaw}`} className="hover:text-black flex items-center gap-1.5">
+            <a href={`tel:${COMPANY_INFO.contact.telephoneRaw}`} aria-label={`Call Blue Sphere Facilities Management at ${COMPANY_INFO.contact.telephone}`} className="hover:text-black flex items-center gap-1.5">
               <Phone className="w-3.5 h-3.5 text-blue-600" />
               <span>{COMPANY_INFO.contact.telephone}</span>
             </a>

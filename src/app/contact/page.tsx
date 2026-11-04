@@ -4,10 +4,7 @@ import {
   MapPin,
   Phone,
   Mail,
-  MessageSquare,
-  ExternalLink,
   ShieldCheck,
-  Clock
 } from "lucide-react";
 import { PageHero } from "@/components/common/PageHero";
 import { SectionHeading } from "@/components/common/SectionHeading";
@@ -16,21 +13,21 @@ import { COMPANY_INFO } from "@/data/company";
 import { BreadcrumbSchema } from "@/components/seo/BreadcrumbSchema";
 
 export const metadata: Metadata = {
-  title: "Contact Blue Sphere Facilities Management FZCO | Dubai",
+  title: "Contact Dubai Silicon Oasis Headquarters",
   description:
     "Contact Blue Sphere Facilities Management – FZCO in Dubai Silicon Oasis. Telephone: +971 50 743 7972. Email: info@bluespherefzco.com. Request a facility consultation or advisory review.",
   alternates: {
     canonical: "/contact/",
   },
   openGraph: {
-    title: "Contact Blue Sphere Facilities Management FZCO | Dubai",
+    title: "Contact Dubai Silicon Oasis Headquarters",
     description:
       "Contact Blue Sphere Facilities Management – FZCO in Dubai Silicon Oasis. Telephone: +971 50 743 7972. Email: info@bluespherefzco.com.",
     url: `${COMPANY_INFO.contact.websiteUrl}/contact/`,
     type: "website",
     images: [
       {
-        url: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&h=630&q=80",
+        url: "/images/dubai-fm-advisory-consultancy-boardroom.jpg",
         width: 1200,
         height: 630,
         alt: "Contact Blue Sphere Dubai Head Office",
@@ -39,11 +36,11 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Contact Blue Sphere Facilities Management FZCO | Dubai",
+    title: "Contact Dubai Silicon Oasis Headquarters",
     description:
       "Contact Blue Sphere Facilities Management – FZCO in Dubai Silicon Oasis. Call +971 50 743 7972.",
     images: [
-      "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&h=630&q=80",
+      "/images/dubai-fm-advisory-consultancy-boardroom.jpg",
     ],
   },
 };
@@ -109,7 +106,7 @@ export default function ContactPage() {
                     </h3>
                     <p className="text-base font-bold text-slate-950">
                       <a
-                        href={`tel:${COMPANY_INFO.contact.telephoneRaw}`}
+                        href={`tel:${COMPANY_INFO.contact.telephoneRaw}`} aria-label={`Call Blue Sphere Facilities Management at ${COMPANY_INFO.contact.telephone}`}
                         className="hover:text-blue-600 transition-colors"
                       >
                         {COMPANY_INFO.contact.telephone}

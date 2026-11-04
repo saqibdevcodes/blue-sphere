@@ -43,7 +43,7 @@ export default function NotFound() {
 
         <div className="pt-6 border-t border-slate-100 text-xs text-slate-500">
           Need operational assistance? Call us directly at{" "}
-          <a href={`tel:${COMPANY_INFO.contact.telephoneRaw}`} className="text-blue-600 font-bold hover:underline">
+          <a href={`tel:${COMPANY_INFO.contact.telephoneRaw}`} aria-label={`Call Blue Sphere Facilities Management at ${COMPANY_INFO.contact.telephone}`} className="text-blue-600 font-bold hover:underline">
             {COMPANY_INFO.contact.telephone}
           </a>
         </div>

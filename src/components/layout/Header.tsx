@@ -8,7 +8,6 @@ import {
   Menu,
   X,
   ArrowRight,
-  ArrowUpRight,
   Building2,
   LineChart,
   Wrench,
@@ -23,7 +22,6 @@ import {
 } from "lucide-react";
 import { Logo } from "@/components/brand/Logo";
 import { MAIN_NAV_ITEMS } from "@/data/navigation";
-import { COMPANY_INFO } from "@/data/company";
 import { MobileNavigation } from "./MobileNavigation";
 
 const SERVICE_ICONS: Record<string, React.ElementType> = {
@@ -60,8 +58,11 @@ export function Header() {
   }, []);
 
   useEffect(() => {
-    setActiveDropdown(null);
-    setMobileMenuOpen(false);
+    const timer = setTimeout(() => {
+      setActiveDropdown(null);
+      setMobileMenuOpen(false);
+    }, 0);
+    return () => clearTimeout(timer);
   }, [pathname]);
 
   const handleMouseEnter = (label: string) => {

@@ -6,123 +6,110 @@ import { HOME_FAQS } from "@/data/faqs";
 export function StructuredData() {
   const baseUrl = COMPANY_INFO.contact.websiteUrl.replace(/\/+$/, "");
 
-  // 1. Organization Schema
-  const organizationSchema = {
+  // 1. Organization & ProfessionalService / LocalBusiness Schema
+  const professionalBusinessSchema = {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    "@id": `${baseUrl}/#organization`,
+    "@type": ["ProfessionalService", "LocalBusiness"],
+    "@id": baseUrl + "/#localbusiness",
     name: COMPANY_INFO.name,
-    alternateName: [COMPANY_INFO.shortName, "Blue Sphere FZCO", "Blue Sphere FM"],
-    legalName: COMPANY_INFO.name,
-    url: `${baseUrl}/`,
-    logo: {
-      "@type": "ImageObject",
-      url: `${baseUrl}/logo.png`,
-      caption: COMPANY_INFO.name,
-    },
-    image: `${baseUrl}/logo.png`,
-    description: COMPANY_INFO.tagline,
-    email: COMPANY_INFO.contact.email,
-    telephone: COMPANY_INFO.contact.telephoneRaw,
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: `${COMPANY_INFO.address.building}, ${COMPANY_INFO.address.hub}`,
-      addressLocality: COMPANY_INFO.address.area,
-      addressRegion: COMPANY_INFO.address.emirate,
-      addressCountry: "AE",
-    },
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: 25.1213454,
-      longitude: 55.3789498,
-    },
-    contactPoint: [
-      {
-        "@type": "ContactPoint",
-        telephone: COMPANY_INFO.contact.telephoneRaw,
-        contactType: "customer service",
-        areaServed: "AE",
-        availableLanguage: ["English", "Arabic"],
-      },
+    alternateName: [
+      COMPANY_INFO.shortName,
+      "Blue Sphere Facilities Management",
+      "Blue Sphere FZCO",
+      "Blue Sphere FM Dubai",
     ],
-  };
-
-  // 2. LocalBusiness / ProfessionalService Schema
-  const professionalServiceSchema = {
-    "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "@id": `${baseUrl}/#localbusiness`,
-    name: COMPANY_INFO.name,
-    alternateName: COMPANY_INFO.shortName,
-    url: `${baseUrl}/`,
-    logo: `${baseUrl}/logo.png`,
-    image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&h=630&q=80",
-    telephone: COMPANY_INFO.contact.telephoneRaw,
+    legalName: COMPANY_INFO.name,
+    url: baseUrl + "/",
+    logo: baseUrl + "/logo.png",
+    image: baseUrl + "/images/dubai-commercial-facility-management-hero.jpg",
+    description:
+      "BLUE SPHERE FACILITIES MANAGEMENT – FZCO is a licensed Dubai Silicon Oasis Free Zone Company specializing in Integrated Facilities Management (IFM), Strategic FM Advisory, Asset Condition Surveys, and Operational Governance across the UAE.",
     email: COMPANY_INFO.contact.email,
-    priceRange: "$$",
+    telephone: COMPANY_INFO.contact.telephoneRaw,
+    priceRange: "$$$$",
     currenciesAccepted: "AED, USD",
-    paymentAccepted: "Cash, Credit Card, Bank Transfer",
+    paymentAccepted: "Bank Transfer, Cheque, Credit Card",
     address: {
       "@type": "PostalAddress",
-      streetAddress: `${COMPANY_INFO.address.building}, ${COMPANY_INFO.address.hub}`,
+      streetAddress: COMPANY_INFO.address.building + ", " + COMPANY_INFO.address.hub,
       addressLocality: COMPANY_INFO.address.area,
       addressRegion: COMPANY_INFO.address.emirate,
       addressCountry: "AE",
     },
     geo: {
       "@type": "GeoCoordinates",
-      latitude: 25.1213454,
-      longitude: 55.3789498,
+      latitude: 25.1181,
+      longitude: 55.3773,
     },
     openingHoursSpecification: [
       {
         "@type": "OpeningHoursSpecification",
-        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        dayOfWeek: [
+          "Sunday",
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+        ],
         opens: "08:00",
         closes: "18:00",
       },
     ],
     areaServed: [
-      {
-        "@type": "City",
-        name: "Dubai",
-      },
-      {
-        "@type": "Country",
-        name: "United Arab Emirates",
-      },
+      { "@type": "City", name: "Dubai" },
+      { "@type": "City", name: "Abu Dhabi" },
+      { "@type": "City", name: "Sharjah" },
+      { "@type": "Country", name: "United Arab Emirates" },
+    ],
+    knowsAbout: [
+      "Integrated Facilities Management (IFM)",
+      "Facility Management Advisory & Consultancy",
+      "Asset Condition Surveys Dubai",
+      "Snagging & Building Handover Oversight",
+      "RERA Lifecycle Reserve Fund Studies",
+      "CAFM / CMMS Administration",
+      "24/7 Facility Helpdesk Operations",
+      "Dubai Civil Defense (DCD) Compliance",
+      "Dubai Municipality Health & Safety Controls",
+      "ISO 41001 Facility Management Systems",
+      "ISO 45001 Occupational Health & Safety",
+      "ISO 14001 Environmental Management",
+      "Preventive & Predictive Maintenance (PPM)",
+      "DEWA Energy & Water Efficiency Audits",
+      "Annual Maintenance Contract (AMC) Governance",
     ],
     hasOfferCatalog: {
       "@type": "OfferCatalog",
-      name: "Facility Management & Advisory Services",
+      name: "UAE Facilities Management & Strategic Advisory Services",
       itemListElement: SERVICES_DATA.map((service, idx) => ({
         "@type": "Offer",
+        position: idx + 1,
         itemOffered: {
           "@type": "Service",
           name: service.title,
-          description: service.heroSubtitle,
-          url: `${baseUrl}/services/${service.slug}/`,
+          description: service.shortDescription,
+          url: baseUrl + "/services/" + service.slug + "/",
         },
-        position: idx + 1,
       })),
     },
   };
 
-  // 3. WebSite Schema
+  // 2. WebSite Schema
   const websiteSchema = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    "@id": `${baseUrl}/#website`,
+    "@id": baseUrl + "/#website",
     name: "Blue Sphere Facilities Management FZCO",
-    url: `${baseUrl}/`,
+    alternateName: "Blue Sphere FM Dubai",
+    url: baseUrl + "/",
     description: COMPANY_INFO.tagline,
     publisher: {
-      "@id": `${baseUrl}/#organization`,
+      "@id": baseUrl + "/#localbusiness",
     },
     inLanguage: "en-AE",
   };
 
-  // 4. FAQPage Schema for Rich Search Results
+  // 3. FAQPage Schema
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -140,11 +127,7 @@ export function StructuredData() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(professionalServiceSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(professionalBusinessSchema) }}
       />
       <script
         type="application/ld+json"

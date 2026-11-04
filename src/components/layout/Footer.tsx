@@ -80,11 +80,11 @@ export function Footer() {
             <div className="space-y-3 text-sm text-slate-600 font-normal">
               <div className="flex items-start gap-2.5">
                 <MapPin className="w-4 h-4 text-blue-600 shrink-0 mt-0.5" />
-                <span>Dubai Digital Park, Building A4, Dubai Silicon Oasis, Dubai, UAE</span>
+                <span>{COMPANY_INFO.address.fullFormatted}</span>
               </div>
               <div className="flex items-center gap-2.5">
                 <Phone className="w-4 h-4 text-blue-600 shrink-0" />
-                <a href={`tel:${COMPANY_INFO.contact.telephoneRaw}`} className="font-semibold text-slate-900 hover:text-blue-600">
+                <a href={`tel:${COMPANY_INFO.contact.telephoneRaw}`} aria-label={`Call Blue Sphere Facilities Management at ${COMPANY_INFO.contact.telephone}`} className="font-semibold text-slate-900 hover:text-blue-600">
                   {COMPANY_INFO.contact.telephone}
                 </a>
               </div>

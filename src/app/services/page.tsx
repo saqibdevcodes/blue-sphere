@@ -1,7 +1,7 @@
 import React from "react";
 import { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, CheckCircle2, ShieldCheck } from "lucide-react";
+import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { PageHero } from "@/components/common/PageHero";
 import { SectionHeading } from "@/components/common/SectionHeading";
 import { ServiceCard } from "@/components/cards/ServiceCard";
@@ -11,21 +11,21 @@ import { COMPANY_INFO } from "@/data/company";
 import { BreadcrumbSchema } from "@/components/seo/BreadcrumbSchema";
 
 export const metadata: Metadata = {
-  title: "Facility Management & Advisory Services | Blue Sphere Dubai",
+  title: "Integrated Facilities Management & Advisory Services",
   description:
     "Comprehensive facility management solutions in Dubai: integrated FM, strategic advisory, operational oversight, safety governance, resource optimization, and asset lifecycle preservation.",
   alternates: {
     canonical: "/services/",
   },
   openGraph: {
-    title: "Facility Management & Advisory Services | Blue Sphere Dubai",
+    title: "Integrated Facilities Management & Advisory Services",
     description:
       "Comprehensive facility management solutions in Dubai: integrated FM, strategic advisory, operational oversight, safety governance, and asset lifecycle preservation.",
     url: `${COMPANY_INFO.contact.websiteUrl}/services/`,
     type: "website",
     images: [
       {
-        url: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&h=630&q=80",
+        url: "/images/dubai-fm-advisory-consultancy-boardroom.jpg",
         width: 1200,
         height: 630,
         alt: "Blue Sphere Facility Management Services Dubai",
@@ -34,11 +34,11 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Facility Management & Advisory Services | Blue Sphere Dubai",
+    title: "Integrated Facilities Management & Advisory Services",
     description:
       "Supporting efficient, safe, compliant, and high-performing facilities across Dubai and the UAE.",
     images: [
-      "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&h=630&q=80",
+      "/images/dubai-fm-advisory-consultancy-boardroom.jpg",
     ],
   },
 };

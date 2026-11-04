@@ -1,19 +1,18 @@
 import React from "react";
 import { Metadata } from "next";
-import { AlertCircle } from "lucide-react";
 import { PageHero } from "@/components/common/PageHero";
 import { COMPANY_INFO } from "@/data/company";
 import { BreadcrumbSchema } from "@/components/seo/BreadcrumbSchema";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | Blue Sphere Facilities Management FZCO",
+  title: "Privacy Policy & Data Protection",
   description:
     "Privacy Policy and data governance practices for Blue Sphere Facilities Management – FZCO, Dubai, United Arab Emirates.",
   alternates: {
     canonical: "/privacy-policy/",
   },
   openGraph: {
-    title: "Privacy Policy | Blue Sphere Facilities Management FZCO",
+    title: "Privacy Policy & Data Protection",
     description:
       "Privacy Policy and data governance practices for Blue Sphere Facilities Management – FZCO, Dubai, UAE.",
     url: `${COMPANY_INFO.contact.websiteUrl}/privacy-policy/`,

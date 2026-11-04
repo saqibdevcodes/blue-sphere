@@ -20,7 +20,7 @@ export function CTASection({
           {/* Subtle architectural background texture */}
           <div className="absolute inset-0 z-0">
             <Image
-              src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2000&q=80"
+              src="/images/dubai-commercial-facility-management-hero.jpg"
               alt=""
               fill
               sizes="100vw"
@@ -58,7 +58,7 @@ export function CTASection({
               </Link>
 
               <a
-                href={`tel:${COMPANY_INFO.contact.telephoneRaw}`}
+                href={`tel:${COMPANY_INFO.contact.telephoneRaw}`} aria-label={`Call Blue Sphere Facilities Management at ${COMPANY_INFO.contact.telephone}`}
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 text-xs sm:text-sm font-semibold uppercase tracking-wider text-white hover:text-white bg-white/10 hover:bg-white/20 border border-white/20 rounded-full backdrop-blur-sm transition-all"
               >
                 <Phone className="w-4 h-4 text-blue-400" />

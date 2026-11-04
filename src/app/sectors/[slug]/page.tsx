@@ -8,8 +8,8 @@ import {
   ArrowRight,
   Phone,
   Mail,
-  ShieldCheck,
-  ArrowUpRight
+  ArrowUpRight,
+  HelpCircle
 } from "lucide-react";
 import { PageHero } from "@/components/common/PageHero";
 import { SectionHeading } from "@/components/common/SectionHeading";
@@ -18,6 +18,7 @@ import { SECTORS_DATA } from "@/data/sectors";
 import { SERVICES_DATA } from "@/data/services";
 import { COMPANY_INFO } from "@/data/company";
 import { BreadcrumbSchema } from "@/components/seo/BreadcrumbSchema";
+import { FAQPageSchema } from "@/components/seo/FAQPageSchema";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -39,13 +40,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     };
   }
 
-  const pageUrl = `${COMPANY_INFO.contact.websiteUrl}/sectors/${sector.slug}/`;
+  const pageUrl = COMPANY_INFO.contact.websiteUrl.replace(/\/+$/, "") + "/sectors/" + sector.slug + "/";
 
   return {
     title: sector.metaTitle,
     description: sector.metaDescription,
     alternates: {
-      canonical: `/sectors/${sector.slug}/`,
+      canonical: "/sectors/" + sector.slug + "/",
     },
     openGraph: {
       title: sector.metaTitle,
@@ -57,7 +58,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
           url: sector.heroImage,
           width: 1200,
           height: 630,
-          alt: sector.name,
+          alt: sector.name + " - Blue Sphere Dubai",
         },
       ],
     },
@@ -85,9 +86,10 @@ export default async function SectorDetailPage({ params }: Props) {
       <BreadcrumbSchema
         items={[
           { name: "Sectors", url: "/sectors/" },
-          { name: sector.name, url: `/sectors/${sector.slug}/` },
+          { name: sector.name, url: "/sectors/" + sector.slug + "/" },
         ]}
       />
+      <FAQPageSchema faqs={sector.faqs} />
       {/* Page Hero */}
       <PageHero
         eyebrow="SECTOR ENVIRONMENT"
@@ -109,7 +111,7 @@ export default async function SectorDetailPage({ params }: Props) {
               <div className="relative h-[340px] sm:h-[440px] rounded-3xl overflow-hidden shadow-xl border border-black/[0.08]">
                 <Image
                   src={sector.heroImage}
-                  alt={sector.name}
+                  alt={sector.name + " - Blue Sphere Facilities Management Dubai"}
                   fill
                   priority
                   sizes="(max-width: 1024px) 100vw, 65vw"
@@ -120,8 +122,8 @@ export default async function SectorDetailPage({ params }: Props) {
               {/* Sector Overview */}
               <div className="p-8 sm:p-10 rounded-3xl bg-white border border-black/[0.06] shadow-sm space-y-4">
                 <SectionHeading
-                  label="SECTOR OVERVIEW"
-                  heading={`Operational Governance for ${sector.name}`}
+                  label="OPERATIONAL CONTEXT"
+                  heading={"Facility Management for " + sector.name}
                 />
                 <div className="space-y-4 text-base sm:text-lg text-slate-600 leading-relaxed font-normal pt-2">
                   {sector.overview.map((paragraph, idx) => (
@@ -130,25 +132,15 @@ export default async function SectorDetailPage({ params }: Props) {
                 </div>
               </div>
 
-              {/* Healthcare Specific Non-Clinical Disclaimer */}
-              {sector.id === "healthcare" && (
-                <div className="p-6 rounded-3xl bg-blue-50/70 border border-blue-200/80 flex items-start gap-3 text-xs sm:text-sm text-blue-950 font-normal">
-                  <ShieldCheck className="w-5 h-5 text-blue-600 shrink-0 mt-0.5" />
-                  <div>
-                    <span className="font-bold">Operational Scope Clarification:</span> Blue Sphere delivers non-clinical facility management, operational coordination, hygiene support workflows, and utility continuity oversight. We do not provide clinical, diagnostic, medical, or statutory healthcare regulatory services.
-                  </div>
-                </div>
-              )}
-
               {/* Operational Priorities */}
               <div className="p-8 sm:p-10 rounded-3xl bg-white border border-black/[0.06] shadow-sm space-y-6">
                 <h3 className="text-xl sm:text-2xl font-bold text-slate-950">
-                  Operational Priorities &amp; Service Objectives
+                  Primary Operational Priorities
                 </h3>
                 <div className="grid grid-cols-1 gap-4">
                   {sector.operationalPriorities.map((priority, idx) => (
                     <div key={idx} className="flex items-start gap-3.5">
-                      <div className="w-5 h-5 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0 mt-0.5">
+                      <div className="w-5 h-5 rounded-full bg-blue-50 text-blue-600 flex items-center justify-center shrink-0 mt-0.5">
                         <CheckCircle2 className="w-4 h-4" />
                       </div>
                       <span className="text-sm sm:text-base text-slate-800 font-semibold">
@@ -159,17 +151,17 @@ export default async function SectorDetailPage({ params }: Props) {
                 </div>
               </div>
 
-              {/* Key Environmental Considerations & Focus Areas */}
+              {/* Key Considerations & Focus Areas */}
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="p-7 sm:p-8 rounded-3xl border border-black/[0.06] bg-white shadow-sm space-y-4">
                   <h4 className="text-base font-bold text-slate-950 border-b border-slate-100 pb-3">
-                    Environment Considerations
+                    Environmental Considerations
                   </h4>
                   <ul className="space-y-2.5">
-                    {sector.keyConsiderations.map((item, idx) => (
+                    {sector.keyConsiderations.map((consideration, idx) => (
                       <li key={idx} className="flex items-start gap-2 text-sm text-slate-600 font-normal">
                         <span className="w-1.5 h-1.5 rounded-full bg-blue-600 mt-2 shrink-0" />
-                        <span>{item}</span>
+                        <span>{consideration}</span>
                       </li>
                     ))}
                   </ul>
@@ -177,7 +169,7 @@ export default async function SectorDetailPage({ params }: Props) {
 
                 <div className="p-7 sm:p-8 rounded-3xl border border-black/[0.06] bg-white shadow-sm space-y-4">
                   <h4 className="text-base font-bold text-slate-950 border-b border-slate-100 pb-3">
-                    Core Focus Disciplines
+                    Target Focus Areas
                   </h4>
                   <ul className="space-y-2.5">
                     {sector.focusAreas.map((area, idx) => (
@@ -190,52 +182,83 @@ export default async function SectorDetailPage({ params }: Props) {
                 </div>
               </div>
 
-              {/* Integrated Services for this Sector */}
+              {/* Related Services */}
               <div className="p-8 sm:p-10 rounded-3xl bg-white border border-black/[0.06] shadow-sm space-y-6">
                 <h3 className="text-xl sm:text-2xl font-bold text-slate-950">
-                  Recommended Blue Sphere Services for this Sector
+                  Relevant Service Disciplines
                 </h3>
+                <p className="text-sm text-slate-600 leading-relaxed font-normal">
+                  Our operational framework for {sector.name.toLowerCase()} integrates multiple facility disciplines:
+                </p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   {SERVICES_DATA.slice(0, 4).map((service) => (
                     <Link
                       key={service.id}
-                      href={`/services/${service.slug}`}
+                      href={"/services/" + service.slug}
                       className="group p-4 rounded-2xl border border-black/[0.06] hover:border-black/20 hover:bg-slate-50 transition-all flex items-center justify-between"
                     >
                       <div className="space-y-0.5">
-                        <div className="text-sm font-bold text-slate-950 group-hover:text-blue-600 transition-colors">
+                        <span className="text-sm font-bold text-slate-900 group-hover:text-blue-600 transition-colors">
                           {service.title}
-                        </div>
-                        <div className="text-xs text-slate-500 line-clamp-1 font-normal">
+                        </span>
+                        <p className="text-xs text-slate-500 line-clamp-1">
                           {service.shortDescription}
-                        </div>
+                        </p>
                       </div>
-                      <ArrowUpRight className="w-4 h-4 text-slate-400 group-hover:text-black shrink-0 ml-2" />
+                      <ArrowUpRight className="w-4 h-4 text-slate-400 group-hover:text-black group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform shrink-0" />
                     </Link>
                   ))}
                 </div>
               </div>
+
+              {/* Sector Specific FAQ Section (AEO & LLM Citation Engine) */}
+              {sector.faqs && sector.faqs.length > 0 && (
+                <div className="p-8 sm:p-10 rounded-3xl bg-white border border-black/[0.06] shadow-sm space-y-6">
+                  <div className="flex items-center gap-2">
+                    <HelpCircle className="w-5 h-5 text-blue-600" />
+                    <h3 className="text-xl sm:text-2xl font-bold text-slate-950">
+                      Frequently Asked Questions: {sector.name}
+                    </h3>
+                  </div>
+                  <div className="space-y-4">
+                    {sector.faqs.map((faq, idx) => (
+                      <div
+                        key={idx}
+                        className="p-5 sm:p-6 rounded-2xl bg-slate-50/80 border border-black/[0.04] space-y-2"
+                      >
+                        <h4 className="text-base font-bold text-slate-950">
+                          {faq.q}
+                        </h4>
+                        <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
+                          {faq.a}
+                        </p>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
             </div>
 
             {/* Right 4 Columns: Sticky Sidebar */}
-            <div className="lg:col-span-4 space-y-6">
-              {/* Sector Advisory Consultation Card */}
+            <div className="lg:col-span-4 space-y-8 lg:sticky lg:top-32">
+              {/* Consultation Card */}
               <div className="p-8 rounded-3xl bg-black text-white shadow-xl space-y-6">
                 <div className="space-y-2">
                   <span className="text-xs font-bold uppercase tracking-widest text-blue-400">
-                    SECTOR CONSULTATION
+                    SECTOR ADVISORY
                   </span>
                   <h3 className="text-2xl font-bold text-white leading-tight">
-                    Manage a {sector.name} Facility?
+                    Assess Your Facility
                   </h3>
                   <p className="text-sm text-slate-300 leading-relaxed font-normal">
-                    Contact Blue Sphere to arrange a confidential review of your facility operations and compliance frameworks.
+                    Connect with our technical advisory team to arrange a confidential review of your property operations in Dubai.
                   </p>
                 </div>
 
                 <div className="space-y-2.5 pt-2">
                   <a
-                    href={`tel:${COMPANY_INFO.contact.telephoneRaw}`}
+                    href={"tel:" + COMPANY_INFO.contact.telephoneRaw}
+                    aria-label={"Call Blue Sphere Facilities Management at " + COMPANY_INFO.contact.telephone}
                     className="flex items-center gap-3 p-3.5 rounded-2xl bg-white/10 hover:bg-white/15 transition-colors text-sm font-semibold"
                   >
                     <Phone className="w-4 h-4 text-blue-400 shrink-0" />
@@ -243,7 +266,7 @@ export default async function SectorDetailPage({ params }: Props) {
                   </a>
 
                   <a
-                    href={`mailto:${COMPANY_INFO.contact.email}`}
+                    href={"mailto:" + COMPANY_INFO.contact.email}
                     className="flex items-center gap-3 p-3.5 rounded-2xl bg-white/10 hover:bg-white/15 transition-colors text-xs font-semibold break-all"
                   >
                     <Mail className="w-4 h-4 text-blue-400 shrink-0" />
@@ -255,7 +278,7 @@ export default async function SectorDetailPage({ params }: Props) {
                   href="/contact"
                   className="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 text-xs font-semibold uppercase tracking-wider text-black bg-white hover:bg-slate-100 rounded-full shadow-md transition-all text-center active:scale-95"
                 >
-                  <span>Request Sector Proposal</span>
+                  <span>Request Assessment</span>
                   <ArrowRight className="w-4 h-4" />
                 </Link>
               </div>
@@ -263,13 +286,13 @@ export default async function SectorDetailPage({ params }: Props) {
               {/* Other Sectors Navigation */}
               <div className="p-7 rounded-3xl bg-white border border-black/[0.06] shadow-sm space-y-4">
                 <h4 className="text-xs font-bold uppercase tracking-widest text-slate-400">
-                  Other Sectors Served
+                  Other Property Sectors
                 </h4>
                 <ul className="space-y-1.5">
                   {otherSectors.map((other) => (
                     <li key={other.slug}>
                       <Link
-                        href={`/sectors/${other.slug}`}
+                        href={"/sectors/" + other.slug}
                         className="group flex items-center justify-between p-2.5 rounded-xl hover:bg-slate-50 text-sm font-semibold text-slate-700 hover:text-black transition-all"
                       >
                         <span className="line-clamp-1">{other.name}</span>
@@ -284,7 +307,7 @@ export default async function SectorDetailPage({ params }: Props) {
         </div>
       </section>
 
-      {/* CTA Section */}
+      {/* Bottom CTA */}
       <CTASection />
     </div>
   );

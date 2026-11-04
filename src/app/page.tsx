@@ -5,22 +5,10 @@ import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowRight,
-  ArrowUpRight,
   Check,
   X,
   ChevronDown,
   ShieldCheck,
-  Building2,
-  Activity,
-  TrendingUp,
-  Phone,
-  Mail,
-  MapPin,
-  Clock,
-  Award,
-  Sparkles,
-  Zap,
-  CheckCircle2
 } from "lucide-react";
 import { SectionHeading } from "@/components/common/SectionHeading";
 import { ServiceCard } from "@/components/cards/ServiceCard";
@@ -29,7 +17,6 @@ import { ProcessTimeline } from "@/components/sections/ProcessTimeline";
 import { CTASection } from "@/components/sections/CTASection";
 import { SERVICES_DATA } from "@/data/services";
 import { SECTORS_DATA } from "@/data/sectors";
-import { COMPANY_INFO } from "@/data/company";
 import { HOME_FAQS } from "@/data/faqs";
 
 export default function HomePage() {
@@ -99,8 +86,8 @@ export default function HomePage() {
           {/* Hero Visual Showcase Card (Rounded-3xl with Floating Stat Badges) */}
           <div className="mt-12 sm:mt-16 relative rounded-3xl overflow-hidden shadow-2xl border border-black/[0.08] aspect-[16/9] sm:aspect-[21/9]">
             <Image
-              src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2400&q=85"
-              alt="Dubai Commercial Facility Operations"
+              src="/images/dubai-commercial-facility-management-hero.jpg"
+              alt="Blue Sphere Facilities Management - Integrated Commercial Facility Operations Dubai UAE"
               fill
               priority
               sizes="100vw"

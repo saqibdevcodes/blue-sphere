@@ -11,21 +11,21 @@ import { COMPANY_INFO } from "@/data/company";
 import { BreadcrumbSchema } from "@/components/seo/BreadcrumbSchema";
 
 export const metadata: Metadata = {
-  title: "Target Sectors & Environments | Blue Sphere Facilities Management",
+  title: "Commercial, Industrial & Healthcare FM Sectors",
   description:
     "Tailored facility management and operational support across commercial office towers, industrial logistics parks, healthcare centers, leisure venues, and public spaces in Dubai, UAE.",
   alternates: {
     canonical: "/sectors/",
   },
   openGraph: {
-    title: "Target Sectors & Environments | Blue Sphere Dubai",
+    title: "Commercial, Industrial & Healthcare FM Sectors",
     description:
       "Tailored facility management and operational support across commercial, industrial, healthcare, leisure, and public sectors in Dubai, UAE.",
     url: `${COMPANY_INFO.contact.websiteUrl}/sectors/`,
     type: "website",
     images: [
       {
-        url: "https://images.unsplash.com/photo-1541888946425-d0fbb186156f?auto=format&fit=crop&w=1200&h=630&q=80",
+        url: "/images/dubai-facility-management-sectors-infrastructure.jpg",
         width: 1200,
         height: 630,
         alt: "Facility Management Sectors Dubai",
@@ -34,11 +34,11 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Target Sectors & Environments | Blue Sphere Dubai",
+    title: "Commercial, Industrial & Healthcare FM Sectors",
     description:
       "Specialized facility management across commercial, healthcare, industrial, and public spaces in the UAE.",
     images: [
-      "https://images.unsplash.com/photo-1541888946425-d0fbb186156f?auto=format&fit=crop&w=1200&h=630&q=80",
+      "/images/dubai-facility-management-sectors-infrastructure.jpg",
     ],
   },
 };

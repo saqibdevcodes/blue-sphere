@@ -24,8 +24,8 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(COMPANY_INFO.contact.websiteUrl),
   title: {
-    default: "Blue Sphere Facilities Management FZCO | Dubai, UAE",
-    template: "%s | Blue Sphere Facilities Management",
+    default: "Blue Sphere Facilities Management FZCO | IFM & Advisory Dubai, UAE",
+    template: "%s | Blue Sphere Facilities Management Dubai",
   },
   description:
     "Blue Sphere Facilities Management FZCO provides professional facility management, advisory, and operational support for commercial, industrial, healthcare, leisure, and public facilities in Dubai, UAE.",
@@ -74,7 +74,7 @@ export const metadata: Metadata = {
     siteName: COMPANY_INFO.name,
     images: [
       {
-        url: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&h=630&q=80",
+        url: "/images/dubai-commercial-facility-management-hero.jpg",
         width: 1200,
         height: 630,
         alt: "Blue Sphere Facilities Management Dubai Head Office",
@@ -87,7 +87,7 @@ export const metadata: Metadata = {
     description:
       "Professional facility management, advisory, and operational support across Dubai and the UAE.",
     images: [
-      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&h=630&q=80",
+      "/images/dubai-commercial-facility-management-hero.jpg",
     ],
   },
   robots: {
@@ -103,9 +103,9 @@ export const metadata: Metadata = {
   },
   other: {
     "geo.region": "AE-DU",
-    "geo.placename": "Dubai, United Arab Emirates",
-    "geo.position": "25.1213454;55.3789498",
-    "ICBM": "25.1213454, 55.3789498",
+    "geo.placename": "Dubai Silicon Oasis, Dubai",
+    "geo.position": "25.1181;55.3773",
+    "ICBM": "25.1181, 55.3773",
   },
 };
 

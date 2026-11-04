@@ -3,7 +3,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { Metadata } from "next";
 import {
-  Building2,
   MapPin,
   ShieldCheck,
   CheckCircle2,
@@ -20,21 +19,21 @@ import { COMPANY_INFO } from "@/data/company";
 import { BreadcrumbSchema } from "@/components/seo/BreadcrumbSchema";
 
 export const metadata: Metadata = {
-  title: "About Us | Blue Sphere Facilities Management FZCO",
+  title: "About Our FM Advisory & Governance Leadership",
   description:
     "Learn about BLUE SPHERE FACILITIES MANAGEMENT – FZCO, a premier Dubai-based facilities management and advisory firm committed to operational excellence, safety, and long-term asset value.",
   alternates: {
     canonical: "/about/",
   },
   openGraph: {
-    title: "About Us | Blue Sphere Facilities Management FZCO",
+    title: "About Our FM Advisory & Governance Leadership",
     description:
       "Dubai-based facilities management and advisory company committed to operational excellence, safety, compliance, and long-term facility performance.",
     url: `${COMPANY_INFO.contact.websiteUrl}/about/`,
     type: "website",
     images: [
       {
-        url: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&h=630&q=80",
+        url: "/images/dubai-commercial-facility-management-hero.jpg",
         width: 1200,
         height: 630,
         alt: "About Blue Sphere Facilities Management Dubai",
@@ -43,11 +42,11 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "About Us | Blue Sphere Facilities Management FZCO",
+    title: "About Our FM Advisory & Governance Leadership",
     description:
       "Dubai-based facilities management and advisory company committed to operational excellence, safety, compliance, and long-term facility performance.",
     images: [
-      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&h=630&q=80",
+      "/images/dubai-commercial-facility-management-hero.jpg",
     ],
   },
 };
@@ -106,8 +105,8 @@ export default function AboutPage() {
             <div className="lg:col-span-5 space-y-6">
               <div className="relative h-[340px] rounded-3xl overflow-hidden shadow-xl border border-black/[0.08]">
                 <Image
-                  src="https://images.unsplash.com/photo-1577495508048-b635879837f1?auto=format&fit=crop&w=1200&q=80"
-                  alt="Modern Facility in Dubai Silicon Oasis"
+                  src="/images/dubai-silicon-oasis-headquarters.jpg"
+                  alt="Blue Sphere Headquarters - Dubai Digital Park, Dubai Silicon Oasis, UAE"
                   fill
                   sizes="(max-width: 1024px) 100vw, 40vw"
                   className="object-cover object-center"
@@ -127,7 +126,7 @@ export default function AboutPage() {
                   </p>
                   <p>
                     <span className="font-semibold text-slate-800">Telephone:</span>{" "}
-                    <a href={`tel:${COMPANY_INFO.contact.telephoneRaw}`} className="text-blue-600 hover:underline">
+                    <a href={`tel:${COMPANY_INFO.contact.telephoneRaw}`} aria-label={`Call Blue Sphere Facilities Management at ${COMPANY_INFO.contact.telephone}`} className="text-blue-600 hover:underline">
                       {COMPANY_INFO.contact.telephone}
                     </a>
                   </p>
