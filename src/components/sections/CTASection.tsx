@@ -1,7 +1,7 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { Phone, ArrowRight, ShieldCheck, Mail } from "lucide-react";
+import { Phone, ArrowRight, ShieldCheck } from "lucide-react";
 import { COMPANY_INFO } from "@/data/company";
 
 interface CTASectionProps {
@@ -17,15 +17,14 @@ export function CTASection({
     <section className="py-16 sm:py-20 lg:py-24 bg-[#f7f7f7]">
       <div className="max-w-[1500px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="relative rounded-3xl bg-black text-white overflow-hidden p-8 sm:p-14 lg:p-20 shadow-2xl border border-black/10">
-          {/* Subtle architectural background texture */}
+          {/* Subtle architectural background texture with non-empty descriptive alt */}
           <div className="absolute inset-0 z-0">
             <Image
               src="/images/dubai-commercial-facility-management-hero.jpg"
-              alt=""
+              alt="Modern commercial towers in Dubai managed by Blue Sphere Facilities Management FZCO"
               fill
               sizes="100vw"
               className="object-cover object-center opacity-20"
-              aria-hidden="true"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black via-black/90 to-black/70" />
             <div className="absolute inset-0 bg-subtle-grid opacity-10" />
@@ -58,7 +57,8 @@ export function CTASection({
               </Link>
 
               <a
-                href={`tel:${COMPANY_INFO.contact.telephoneRaw}`} aria-label={`Call Blue Sphere Facilities Management at ${COMPANY_INFO.contact.telephone}`}
+                href={"tel:" + COMPANY_INFO.contact.telephoneRaw}
+                aria-label={"Call Blue Sphere Facilities Management at " + COMPANY_INFO.contact.telephone}
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 text-xs sm:text-sm font-semibold uppercase tracking-wider text-white hover:text-white bg-white/10 hover:bg-white/20 border border-white/20 rounded-full backdrop-blur-sm transition-all"
               >
                 <Phone className="w-4 h-4 text-blue-400" />
@@ -68,14 +68,11 @@ export function CTASection({
 
             {/* Micro Details */}
             <div className="pt-6 flex flex-wrap items-center justify-center gap-6 text-xs text-slate-400 border-t border-white/10 mt-8">
-              <span className="flex items-center gap-1.5">
-                <Mail className="w-3.5 h-3.5 text-blue-400" />
-                <a href={`mailto:${COMPANY_INFO.contact.email}`} className="hover:text-white transition-colors">
-                  {COMPANY_INFO.contact.email}
-                </a>
-              </span>
+              <span>Dubai Silicon Oasis Headquarters</span>
               <span>•</span>
-              <span>Dubai Digital Park, Dubai Silicon Oasis, UAE</span>
+              <span>ISO 41001 Aligned Governance</span>
+              <span>•</span>
+              <span>Single Point SLA Accountability</span>
             </div>
           </div>
         </div>

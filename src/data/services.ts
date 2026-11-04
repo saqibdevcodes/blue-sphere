@@ -56,9 +56,9 @@ export const SERVICES_DATA: ServiceItem[] = [
     ],
     icon: "Building",
     featuredImage: "/images/dubai-commercial-facility-management-hero.jpg",
-    metaTitle: "Integrated Facilities Management Dubai | Hard & Soft IFM Services",
+    metaTitle: "Integrated Facility Management Dubai | Blue Sphere IFM",
     metaDescription:
-      "Integrated Facilities Management (IFM) in Dubai. Single-point SLA accountability, Hard & Soft FM coordination (MEP, HVAC, PPM), and AMC vendor governance.",
+      "Single-point Integrated Facilities Management in Dubai. Total Hard & Soft FM coordination, predictive MEP maintenance, and vendor AMC governance.",
     faqs: [
       {
         q: "What does Integrated Facilities Management (IFM) cover at Blue Sphere Dubai?",
@@ -110,9 +110,9 @@ export const SERVICES_DATA: ServiceItem[] = [
     ],
     icon: "Briefcase",
     featuredImage: "/images/dubai-fm-advisory-consultancy-boardroom.jpg",
-    metaTitle: "FM Advisory & Consultancy Dubai | Asset Condition Surveys & Handover",
+    metaTitle: "FM Advisory & Consultancy Dubai | Blue Sphere FZCO",
     metaDescription:
-      "Strategic FM consultancy in Dubai. Asset condition surveys, snagging and building handover oversight, RERA reserve fund studies, and ISO 41001 framework design.",
+      "Strategic FM consultancy in Dubai Silicon Oasis. Asset condition surveys, handover snagging, RERA reserve fund studies, and CAPEX planning.",
     faqs: [
       {
         q: "What is an FM Asset Condition Survey and why is it essential in Dubai?",
@@ -163,9 +163,9 @@ export const SERVICES_DATA: ServiceItem[] = [
     ],
     icon: "Layers",
     featuredImage: "/images/operational-support-cafm-helpdesk-dubai.jpg",
-    metaTitle: "Facility Operational Support Dubai | CAFM & 24/7 Contractor Governance",
+    metaTitle: "Facility Operational Support Dubai | Blue Sphere FZCO",
     metaDescription:
-      "Operational facility management support in Dubai. CAFM / CMMS administration, 24/7 contractor helpdesk coordination, and multi-vendor SLA auditing.",
+      "Hands-on facility operational support in Dubai. CAFM and CMMS workflow administration, 24/7 helpdesk dispatch, and multi-vendor SLA auditing.",
     faqs: [
       {
         q: "What CAFM / CMMS platforms can Blue Sphere administer?",
@@ -217,9 +217,9 @@ export const SERVICES_DATA: ServiceItem[] = [
     ],
     icon: "ShieldAlert",
     featuredImage: "/images/safety-regulatory-compliance-dcd-dubai.jpg",
-    metaTitle: "Safety & Regulatory Compliance Support Dubai | DCD & Municipality Audits",
+    metaTitle: "Safety & Compliance Support Dubai | Blue Sphere FZCO",
     metaDescription:
-      "Dubai Civil Defense (DCD) compliance, Dubai Municipality safety controls, HSE risk assessments, and ISO 45001 audit readiness for UAE commercial facilities.",
+      "Dubai Civil Defense (DCD) compliance documentation, Dubai Municipality health safety controls, HSE risk assessments, and ISO 45001 readiness.",
     faqs: [
       {
         q: "What Dubai Civil Defense (DCD) compliance records are required for commercial buildings?",
@@ -270,9 +270,9 @@ export const SERVICES_DATA: ServiceItem[] = [
     ],
     icon: "Gauge",
     featuredImage: "/images/performance-operational-efficiency-ppm-dubai.jpg",
-    metaTitle: "Facility Performance & Efficiency Dubai | PPM & OPEX Cost Reduction",
+    metaTitle: "Facility Performance & PPM Efficiency | Blue Sphere",
     metaDescription:
-      "Facility performance and operational efficiency in Dubai. Preventive PPM optimization, vendor KPI scoring, BMS calibration, and measurable OPEX cost reduction.",
+      "Facility performance and operational efficiency in Dubai. Preventive PPM optimization, vendor KPI scoring, BMS tuning, and OPEX cost reduction.",
     faqs: [
       {
         q: "How does PPM optimization reduce OPEX in Dubai commercial buildings?",
@@ -324,9 +324,9 @@ export const SERVICES_DATA: ServiceItem[] = [
     ],
     icon: "Leaf",
     featuredImage: "/images/sustainability-dewa-energy-efficiency-dubai.jpg",
-    metaTitle: "Facility Sustainability & Value Enhancement Dubai | DEWA Energy Audits",
+    metaTitle: "Facility Sustainability & Value Dubai | Blue Sphere",
     metaDescription:
-      "Sustainable facility management in Dubai. DEWA energy and water efficiency audits, HVAC optimization, Al Sa'fat compliance, and ISO 14001 / 50001 practices.",
+      "Sustainable facility management in Dubai. DEWA energy and water audits, chiller plant optimization, Al Sa'fat compliance, and asset preservation.",
     faqs: [
       {
         q: "What does a DEWA energy and water audit evaluate?",

@@ -55,9 +55,9 @@ export const SECTORS_DATA: SectorItem[] = [
     ],
     image: "/images/dubai-commercial-facility-management-hero.jpg",
     heroImage: "/images/commercial-office-towers-business-bay-detail.jpg",
-    metaTitle: "Commercial Towers Facility Management Dubai | DIFC, Business Bay & DSO",
+    metaTitle: "Commercial Towers FM Dubai | Blue Sphere Facilities",
     metaDescription:
-      "Facility management for commercial office towers and business parks in DIFC, Business Bay, and Dubai Silicon Oasis. Tenant satisfaction and MEP optimization.",
+      "Grade-A commercial office tower and business park facility management in DIFC, Business Bay, and DSO. Tenant liaison and chiller plant care.",
     faqs: [
       {
         q: "How does Blue Sphere maintain Grade-A standards in high-rise commercial towers?",
@@ -107,9 +107,9 @@ export const SECTORS_DATA: SectorItem[] = [
     ],
     image: "/images/industrial-logistics-facility-management-dubai.jpg",
     heroImage: "/images/industrial-warehouse-operations-logistics-detail.jpg",
-    metaTitle: "Industrial & Logistics FM Support Dubai | JAFZA, DIC & DIP Hubs",
+    metaTitle: "Industrial & Logistics FM Dubai | Blue Sphere FZCO",
     metaDescription:
-      "Industrial facilities management and logistics hub support across JAFZA, Dubai Industrial City, and DIP. Heavy-duty maintenance, loading docks, and HSE safety.",
+      "Heavy-duty facility management for logistics warehouses and industrial plants in JAFZA, DIC, and DIP. Loading bays, power, and HSE controls.",
     faqs: [
       {
         q: "What types of industrial assets does Blue Sphere support in the UAE?",
@@ -159,9 +159,9 @@ export const SECTORS_DATA: SectorItem[] = [
     ],
     image: "/images/healthcare-hospital-facility-management-dubai.jpg",
     heroImage: "/images/hospital-sterile-facility-operations-detail.jpg",
-    metaTitle: "Non-Clinical Healthcare & Hospital FM Dubai | DHA & MOHAP Support",
+    metaTitle: "Healthcare & Hospital FM Support Dubai | Blue Sphere",
     metaDescription:
-      "Non-clinical hospital and healthcare facility management in Dubai. Critical MEP continuity, clean environment protocols, and DHA / MOHAP audit readiness.",
+      "Non-clinical hospital and healthcare facility management in Dubai. Critical MEP continuity, cleanroom air filtration, and DHA audit readiness.",
     faqs: [
       {
         q: "Does Blue Sphere provide clinical or medical staffing?",
@@ -211,9 +211,9 @@ export const SECTORS_DATA: SectorItem[] = [
     ],
     image: "/images/clubs-leisure-facility-management-dubai.jpg",
     heroImage: "/images/clubs-leisure-sports-wellness-detail.jpg",
-    metaTitle: "Clubs & Leisure Facility Management Dubai | Sports & Wellness Assets",
+    metaTitle: "Clubs & Leisure Facility Management | Blue Sphere FM",
     metaDescription:
-      "Facility management for private clubs, sports complexes, and wellness venues in Dubai. Pool filtration, gym equipment PPM, and pristine presentation.",
+      "Tailored facility management for sports clubs, gymnasiums, and luxury leisure venues in Dubai. Pool filtration, hygiene, and event support.",
     faqs: [
       {
         q: "How do you manage pool and spa chemical safety in leisure facilities?",
@@ -263,9 +263,9 @@ export const SECTORS_DATA: SectorItem[] = [
     ],
     image: "/images/parks-public-realm-open-spaces-dubai.jpg",
     heroImage: "/images/parks-recreation-grounds-irrigation-detail.jpg",
-    metaTitle: "Parks & Public Realm Facility Management Dubai | Civic Landscapes",
+    metaTitle: "Parks & Public Spaces FM Dubai | Blue Sphere FZCO",
     metaDescription:
-      "Facility management for parks, public realm landscapes, and civic plazas in Dubai. Smart irrigation, outdoor safety, hardscape care, and community asset stewardship.",
+      "Professional facility management for public realm parks, civic plazas, and community gardens in Dubai. TSE smart irrigation and asset safety.",
     faqs: [
       {
         q: "How does Blue Sphere optimize irrigation water use across public parks in Dubai?",

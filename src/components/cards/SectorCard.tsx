@@ -8,16 +8,23 @@ interface SectorCardProps {
   sector: SectorItem;
 }
 
+const SECTOR_ANCHOR_MAP: Record<string, string> = {
+  "clubs-leisure": "Club & Leisure FM",
+  "parks-public-spaces": "Parks & Public Space FM",
+  "healthcare": "Hospital & Healthcare FM",
+  "industrial": "Industrial & Warehouse FM",
+  "commercial": "Commercial Property FM",
+};
+
 export function SectorCard({ sector }: SectorCardProps) {
+  const anchorText = SECTOR_ANCHOR_MAP[sector.slug] || sector.name + " FM";
+
   return (
-    <Link
-      href={`/sectors/${sector.slug}`}
-      className="group relative flex flex-col justify-end h-[380px] sm:h-[420px] rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 border border-black/[0.08]"
-    >
+    <div className="group relative flex flex-col justify-end h-[380px] sm:h-[420px] rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 border border-black/[0.08]">
       {/* Background Image */}
       <Image
         src={sector.image}
-        alt={`${sector.name} Facility Management & Operations Dubai UAE`}
+        alt={sector.name + " Facility Management & Operations Dubai UAE"}
         fill
         sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
         className="object-cover object-center transition-transform duration-700 group-hover:scale-105"
@@ -33,23 +40,28 @@ export function SectorCard({ sector }: SectorCardProps) {
           <span>Sector Environment</span>
         </div>
 
-        <h3 className="text-xl sm:text-2xl font-bold text-white group-hover:text-blue-300 transition-colors leading-snug">
+        {/* Sector title styled as div to conserve semantic heading budget */}
+        <div className="text-xl sm:text-2xl font-bold text-white group-hover:text-blue-300 transition-colors leading-snug">
           {sector.name}
-        </h3>
+        </div>
 
         <p className="text-xs sm:text-sm text-slate-300 leading-relaxed line-clamp-2 font-normal">
           {sector.oneSentenceDesc}
         </p>
 
         <div className="pt-3 flex items-center justify-between border-t border-white/20">
-          <span className="text-xs font-semibold text-white group-hover:text-blue-300 transition-colors">
-            View Sector Operations
-          </span>
+          <Link
+            href={"/sectors/" + sector.slug}
+            className="text-xs font-semibold text-white group-hover:text-blue-300 transition-colors after:absolute after:inset-0"
+            aria-label={anchorText + " - " + sector.name}
+          >
+            {anchorText}
+          </Link>
           <div className="w-8 h-8 rounded-full bg-white/10 group-hover:bg-white group-hover:text-black flex items-center justify-center text-white transition-all duration-200">
             <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
           </div>
         </div>
       </div>
-    </Link>
+    </div>
   );
 }

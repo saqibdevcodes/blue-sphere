@@ -71,14 +71,15 @@ const SERVICE_THEMES: Record<string, ServiceColorConfig> = {
   },
   "safety-compliance": {
     cardBg:
-      "bg-gradient-to-br from-amber-50/90 via-amber-50/60 to-amber-100/30 border-amber-200/80 hover:border-amber-400/80 hover:from-amber-100/80 hover:to-amber-50/50 hover:shadow-xl hover:shadow-amber-500/10",
+      "bg-gradient-to-br from-emerald-50/90 via-emerald-50/60 to-emerald-100/30 border-emerald-200/80 hover:border-emerald-400/80 hover:from-emerald-100/80 hover:to-emerald-50/50 hover:shadow-xl hover:shadow-emerald-500/10",
     iconContainer:
-      "bg-white text-amber-600 border-amber-200/80 shadow-xs group-hover:bg-amber-600 group-hover:text-white group-hover:border-amber-600 group-hover:shadow-lg group-hover:shadow-amber-500/25",
-    badge: "text-amber-800 bg-white/90 border border-amber-200/80 group-hover:bg-amber-100/90",
-    titleHover: "group-hover:text-amber-600",
-    accentDot: "bg-amber-300 group-hover:bg-amber-600",
-    arrowHover: "bg-white text-amber-600 border border-amber-200/80 group-hover:bg-amber-600 group-hover:text-white group-hover:border-amber-600",
-    divider: "border-amber-200/60",
+      "bg-white text-emerald-600 border-emerald-200/80 shadow-xs group-hover:bg-emerald-600 group-hover:text-white group-hover:border-emerald-600 group-hover:shadow-lg group-hover:shadow-emerald-500/25",
+    badge: "text-emerald-700 bg-white/90 border border-emerald-200/80 group-hover:bg-emerald-100/90",
+    titleHover: "group-hover:text-emerald-600",
+    accentDot: "bg-emerald-300 group-hover:bg-emerald-600",
+    arrowHover:
+      "bg-white text-emerald-600 border border-emerald-200/80 group-hover:bg-emerald-600 group-hover:text-white group-hover:border-emerald-600",
+    divider: "border-emerald-200/60",
   },
   "performance-efficiency": {
     cardBg:
@@ -88,37 +89,37 @@ const SERVICE_THEMES: Record<string, ServiceColorConfig> = {
     badge: "text-violet-700 bg-white/90 border border-violet-200/80 group-hover:bg-violet-100/90",
     titleHover: "group-hover:text-violet-600",
     accentDot: "bg-violet-300 group-hover:bg-violet-600",
-    arrowHover: "bg-white text-violet-600 border border-violet-200/80 group-hover:bg-violet-600 group-hover:text-white group-hover:border-violet-600",
+    arrowHover:
+      "bg-white text-violet-600 border border-violet-200/80 group-hover:bg-violet-600 group-hover:text-white group-hover:border-violet-600",
     divider: "border-violet-200/60",
   },
-  "sustainability": {
+  sustainability: {
     cardBg:
-      "bg-gradient-to-br from-emerald-50/90 via-emerald-50/60 to-emerald-100/30 border-emerald-200/80 hover:border-emerald-400/80 hover:from-emerald-100/80 hover:to-emerald-50/50 hover:shadow-xl hover:shadow-emerald-500/10",
+      "bg-gradient-to-br from-teal-50/90 via-teal-50/60 to-teal-100/30 border-teal-200/80 hover:border-teal-400/80 hover:from-teal-100/80 hover:to-teal-50/50 hover:shadow-xl hover:shadow-teal-500/10",
     iconContainer:
-      "bg-white text-emerald-600 border-emerald-200/80 shadow-xs group-hover:bg-emerald-600 group-hover:text-white group-hover:border-emerald-600 group-hover:shadow-lg group-hover:shadow-emerald-500/25",
-    badge: "text-emerald-700 bg-white/90 border border-emerald-200/80 group-hover:bg-emerald-100/90",
-    titleHover: "group-hover:text-emerald-600",
-    accentDot: "bg-emerald-300 group-hover:bg-emerald-600",
-    arrowHover: "bg-white text-emerald-600 border border-emerald-200/80 group-hover:bg-emerald-600 group-hover:text-white group-hover:border-emerald-600",
-    divider: "border-emerald-200/60",
+      "bg-white text-teal-600 border-teal-200/80 shadow-xs group-hover:bg-teal-600 group-hover:text-white group-hover:border-teal-600 group-hover:shadow-lg group-hover:shadow-teal-500/25",
+    badge: "text-teal-700 bg-white/90 border border-teal-200/80 group-hover:bg-teal-100/90",
+    titleHover: "group-hover:text-teal-600",
+    accentDot: "bg-teal-300 group-hover:bg-teal-600",
+    arrowHover: "bg-white text-teal-600 border border-teal-200/80 group-hover:bg-teal-600 group-hover:text-white group-hover:border-teal-600",
+    divider: "border-teal-200/60",
   },
 };
 
-const DEFAULT_THEME: ServiceColorConfig = {
-  cardBg:
-    "bg-gradient-to-br from-blue-50/90 via-blue-50/60 to-blue-100/30 border-blue-200/80 hover:border-blue-400/80 hover:from-blue-100/80 hover:to-blue-50/50 hover:shadow-xl hover:shadow-blue-500/10",
-  iconContainer:
-    "bg-white text-blue-600 border-blue-200/80 shadow-xs group-hover:bg-blue-600 group-hover:text-white group-hover:border-blue-600 group-hover:shadow-lg group-hover:shadow-blue-500/25",
-  badge: "text-blue-700 bg-white/90 border border-blue-200/80 group-hover:bg-blue-100/90",
-  titleHover: "group-hover:text-blue-600",
-  accentDot: "bg-blue-300 group-hover:bg-blue-600",
-  arrowHover: "bg-white text-blue-600 border border-blue-200/80 group-hover:bg-blue-600 group-hover:text-white group-hover:border-blue-600",
-  divider: "border-blue-200/60",
+const SERVICE_LINK_TEXT: Record<string, string> = {
+  "integrated-facility-management": "Explore Integrated FM",
+  "fm-advisory-consultancy": "Explore FM Advisory",
+  "operational-support": "Explore Operational Support",
+  "safety-compliance": "Explore Safety & Compliance",
+  "performance-efficiency": "Explore Performance & Efficiency",
+  sustainability: "Explore Sustainability FM",
 };
 
 export function ServiceCard({ service, featured = false }: ServiceCardProps) {
   const IconComponent = ICON_MAP[service.icon] || Building2;
-  const theme = SERVICE_THEMES[service.id] || SERVICE_THEMES[service.slug] || DEFAULT_THEME;
+  const theme =
+    SERVICE_THEMES[service.slug] || SERVICE_THEMES["integrated-facility-management"];
+  const linkText = SERVICE_LINK_TEXT[service.slug] || "Explore " + service.title;
 
   return (
     <div
@@ -143,7 +144,7 @@ export function ServiceCard({ service, featured = false }: ServiceCardProps) {
           </span>
         </div>
 
-        {/* Title */}
+        {/* Title (Only 6 H3 tags on Homepage) */}
         <h3
           className={`text-xl sm:text-2xl font-bold text-slate-950 transition-colors mb-3 leading-snug ${theme.titleHover}`}
         >
@@ -168,18 +169,21 @@ export function ServiceCard({ service, featured = false }: ServiceCardProps) {
         </div>
       </div>
 
-      {/* Action Link Button */}
-      <Link
-        href={`/services/${service.slug}`}
-        className={`inline-flex items-center justify-between w-full pt-4 border-t ${theme.divider} text-xs font-bold uppercase tracking-wider text-slate-900 transition-colors ${theme.titleHover}`}
-      >
-        <span>Explore Solution</span>
-        <div
-          className={`w-8 h-8 rounded-full flex items-center justify-center transition-all duration-300 ${theme.arrowHover}`}
+      {/* Action Link Button - uses after:absolute after:inset-0 so the entire card is clickable */}
+      <div className={`pt-4 border-t ${theme.divider}`}>
+        <Link
+          href={"/services/" + service.slug}
+          className={`inline-flex items-center justify-between w-full text-xs font-bold uppercase tracking-wider text-slate-900 transition-colors after:absolute after:inset-0 ${theme.titleHover}`}
+          aria-label={linkText + " - " + service.title}
         >
-          <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-        </div>
-      </Link>
+          <span>{linkText}</span>
+          <div
+            className={`w-8 h-8 rounded-full flex items-center justify-center transition-all duration-300 ${theme.arrowHover}`}
+          >
+            <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+          </div>
+        </Link>
+      </div>
     </div>
   );
 }

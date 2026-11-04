@@ -24,11 +24,11 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(COMPANY_INFO.contact.websiteUrl),
   title: {
-    default: "Blue Sphere Facilities Management FZCO | IFM & Advisory Dubai, UAE",
-    template: "%s | Blue Sphere Facilities Management Dubai",
+    default: "Facility Management & Advisory Dubai | Blue Sphere",
+    template: "%s",
   },
   description:
-    "Blue Sphere Facilities Management FZCO provides professional facility management, advisory, and operational support for commercial, industrial, healthcare, leisure, and public facilities in Dubai, UAE.",
+    "Licensed Dubai FZCO delivering Integrated Facility Management (IFM), strategic FM advisory, safety compliance & operational support across the UAE.",
   keywords: [
     "Facilities Management Dubai",
     "FM Advisory UAE",
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
     address: true,
   },
   alternates: {
-    canonical: "/",
+    canonical: "https://bluespherefzco.com/",
   },
   icons: {
     icon: [
@@ -67,10 +67,10 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_AE",
-    url: `${COMPANY_INFO.contact.websiteUrl}/`,
-    title: "Blue Sphere Facilities Management FZCO | Dubai, UAE",
+    url: COMPANY_INFO.contact.websiteUrl + "/",
+    title: "Facility Management & Advisory Dubai | Blue Sphere",
     description:
-      "Professional facility management, advisory, and operational support designed to enhance safety, efficiency, compliance, sustainability, and long-term facility performance.",
+      "Licensed Dubai FZCO delivering Integrated Facility Management (IFM), strategic FM advisory, safety compliance & operational support across the UAE.",
     siteName: COMPANY_INFO.name,
     images: [
       {
@@ -83,9 +83,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Blue Sphere Facilities Management FZCO | Dubai, UAE",
+    title: "Facility Management & Advisory Dubai | Blue Sphere",
     description:
-      "Professional facility management, advisory, and operational support across Dubai and the UAE.",
+      "Licensed Dubai FZCO delivering Integrated Facility Management (IFM), strategic FM advisory, safety compliance & operational support across the UAE.",
     images: [
       "/images/dubai-commercial-facility-management-hero.jpg",
     ],
@@ -115,13 +115,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${plusJakartaSans.variable} scroll-smooth`}>
+    <html lang="en" className={plusJakartaSans.variable}>
       <head>
         <StructuredData />
       </head>
-      <body className="min-h-screen flex flex-col font-sans bg-white text-slate-900 selection:bg-blue-600 selection:text-white">
+      <body className="font-sans antialiased bg-[#f7f7f7] text-slate-900 selection:bg-blue-600 selection:text-white flex flex-col min-h-screen">
         <Header />
-        <main className="flex-1">{children}</main>
+        <main className="flex-grow">{children}</main>
         <Footer />
         <WhatsAppButton />
       </body>

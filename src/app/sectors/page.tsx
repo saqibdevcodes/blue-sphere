@@ -1,7 +1,7 @@
 import React from "react";
 import { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, ShieldCheck } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { PageHero } from "@/components/common/PageHero";
 import { SectionHeading } from "@/components/common/SectionHeading";
 import { SectorCard } from "@/components/cards/SectorCard";
@@ -11,17 +11,17 @@ import { COMPANY_INFO } from "@/data/company";
 import { BreadcrumbSchema } from "@/components/seo/BreadcrumbSchema";
 
 export const metadata: Metadata = {
-  title: "Commercial, Industrial & Healthcare FM Sectors",
+  title: "Facility Management Sectors Dubai | Blue Sphere FZCO",
   description:
-    "Tailored facility management and operational support across commercial office towers, industrial logistics parks, healthcare centers, leisure venues, and public spaces in Dubai, UAE.",
+    "Specialized facility management across commercial towers, logistics warehouses, healthcare clinics, leisure clubs, and public parks in Dubai.",
   alternates: {
-    canonical: "/sectors/",
+    canonical: "https://bluespherefzco.com/sectors/",
   },
   openGraph: {
-    title: "Commercial, Industrial & Healthcare FM Sectors",
+    title: "Facility Management Sectors Dubai | Blue Sphere FZCO",
     description:
-      "Tailored facility management and operational support across commercial, industrial, healthcare, leisure, and public sectors in Dubai, UAE.",
-    url: `${COMPANY_INFO.contact.websiteUrl}/sectors/`,
+      "Specialized facility management across commercial towers, logistics warehouses, healthcare clinics, leisure clubs, and public parks in Dubai.",
+    url: COMPANY_INFO.contact.websiteUrl + "/sectors/",
     type: "website",
     images: [
       {
@@ -34,9 +34,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Commercial, Industrial & Healthcare FM Sectors",
+    title: "Facility Management Sectors Dubai | Blue Sphere FZCO",
     description:
-      "Specialized facility management across commercial, healthcare, industrial, and public spaces in the UAE.",
+      "Specialized facility management across commercial towers, logistics warehouses, healthcare clinics, leisure clubs, and public parks in Dubai.",
     images: [
       "/images/dubai-facility-management-sectors-infrastructure.jpg",
     ],
@@ -55,23 +55,16 @@ export default function SectorsPage() {
         breadcrumbs={[{ label: "Sectors" }]}
       />
 
-      {/* Overview Intro */}
-      <section className="py-16 sm:py-20 bg-white border-b border-black/[0.06]">
+      {/* Sectors Grid Section */}
+      <section className="py-16 sm:py-24 bg-white border-b border-black/[0.06]">
         <div className="max-w-[1500px] mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl space-y-6">
-            <SectionHeading
-              label="SPECIALIZED SECTOR ALIGNMENT"
-              heading="Operational Models Formulated for Specific Realities"
-              description="From prestigious corporate towers in central business districts to high-throughput logistics depots and sensitive healthcare compounds, we calibrate management frameworks to the exact regulatory and physical demands of each asset class."
-            />
-          </div>
-        </div>
-      </section>
+          <SectionHeading
+            label="SPECIALIZED SECTORS"
+            heading="Sector-specific facility management across the UAE"
+            description="Explore our specialized management services tailored to the distinct regulatory, occupancy, and structural demands of each property environment."
+          />
 
-      {/* Sectors Grid */}
-      <section className="py-16 sm:py-24 bg-[#f7f7f7] border-b border-black/[0.06]">
-        <div className="max-w-[1500px] mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {SECTORS_DATA.map((sector) => (
               <SectorCard key={sector.id} sector={sector} />
             ))}
@@ -79,34 +72,32 @@ export default function SectorsPage() {
         </div>
       </section>
 
-      {/* Sector Standards Callout */}
-      <section className="py-16 bg-white border-b border-black/[0.06]">
-        <div className="max-w-[1500px] mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="p-8 sm:p-12 rounded-3xl bg-black text-white flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
-            <div className="space-y-2 text-center md:text-left max-w-2xl">
-              <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-blue-400">
-                <ShieldCheck className="w-4 h-4" />
-                <span>Sector Compliance Rigor</span>
-              </div>
-              <h3 className="text-2xl font-bold">
-                Does your facility require specialized regulatory workflows?
-              </h3>
-              <p className="text-sm text-slate-300 font-normal">
-                Our operations team conducts comprehensive compliance and risk reviews tailored to the United Arab Emirates regulatory codes.
-              </p>
-            </div>
-            <Link
-              href="/contact"
-              className="inline-flex items-center gap-2 px-8 py-4 rounded-full text-xs sm:text-sm font-semibold uppercase tracking-wider text-black bg-white hover:bg-slate-100 transition-all shrink-0 shadow-md active:scale-95"
-            >
-              <span>Speak with a Sector Director</span>
-              <ArrowRight className="w-4 h-4" />
-            </Link>
+      {/* Sectors Methodology Bridge */}
+      <section className="py-16 sm:py-20 bg-[#f7f7f7] border-b border-black/[0.06]">
+        <div className="max-w-[1500px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+          <div className="space-y-2 max-w-xl text-center md:text-left">
+            <span className="text-xs font-bold uppercase tracking-widest text-slate-400">
+              OPERATIONAL DELIVERY
+            </span>
+            <h2 className="text-2xl font-bold text-slate-950">
+              Explore our structured 6-stage management methodology
+            </h2>
+            <p className="text-sm text-slate-600 font-normal">
+              Learn how our transition, audit, and continuous governance framework adapts to your sector.
+            </p>
           </div>
+
+          <Link
+            href="/our-approach"
+            className="inline-flex items-center gap-2 px-7 py-3.5 text-xs font-semibold uppercase tracking-wider text-white bg-black hover:bg-slate-800 rounded-full shadow-md transition-all shrink-0"
+          >
+            <span>Our Approach</span>
+            <ArrowRight className="w-4 h-4" />
+          </Link>
         </div>
       </section>
 
-      {/* CTA Section */}
+      {/* Bottom CTA */}
       <CTASection />
     </div>
   );

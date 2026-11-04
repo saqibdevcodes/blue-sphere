@@ -8,7 +8,7 @@ import {
   Check,
   X,
   ChevronDown,
-  ShieldCheck,
+  ShieldCheck
 } from "lucide-react";
 import { SectionHeading } from "@/components/common/SectionHeading";
 import { ServiceCard } from "@/components/cards/ServiceCard";
@@ -25,7 +25,7 @@ export default function HomePage() {
 
   return (
     <div className="flex flex-col w-full bg-[#f7f7f7] text-slate-900">
-      {/* 1. HERO SECTION (Agencee Framer Style) */}
+      {/* 1. HERO SECTION */}
       <section className="pt-8 sm:pt-12 pb-16 sm:pb-24">
         <div className="max-w-[1500px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto text-center space-y-6 sm:space-y-8">
@@ -37,16 +37,21 @@ export default function HomePage() {
               </span>
             </div>
 
-            {/* Headline */}
+            {/* Exactly ONE H1 per page: Keyword aligned with body content */}
             <h1 className="text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-slate-950 leading-[1.06]">
-              Professional Facilities.{" "}
-              <span className="text-blue-600">Smarter Operations.</span>{" "}
-              Lasting Value.
+              Integrated Facility Management,{" "}
+              <span className="text-blue-600">Advisory &amp; Operational Support</span>{" "}
+              in Dubai
             </h1>
 
-            {/* Description */}
-            <p className="text-base sm:text-xl text-slate-600 max-w-2xl mx-auto leading-relaxed font-normal">
-              Next-generation facility management, strategic advisory, and operational governance built for commercial, healthcare, and leisure environments across Dubai & the UAE.
+            {/* Visual Brand Tagline */}
+            <p className="text-xs sm:text-sm font-bold uppercase tracking-widest text-slate-500">
+              Professional Facilities. Smarter Operations. Lasting Value.
+            </p>
+
+            {/* Description incorporating target keywords */}
+            <p className="text-base sm:text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed font-normal">
+              Blue Sphere delivers next-generation integrated facility management (IFM), strategic FM advisory, and 24/7 operational support across Dubai and the UAE. We unify Hard &amp; Soft FM maintenance under single-point SLA accountability to protect institutional real estate investments.
             </p>
 
             {/* Dual Pill CTA Buttons */}
@@ -83,7 +88,7 @@ export default function HomePage() {
             </div>
           </div>
 
-          {/* Hero Visual Showcase Card (Rounded-3xl with Floating Stat Badges) */}
+          {/* Hero Visual Showcase Card */}
           <div className="mt-12 sm:mt-16 relative rounded-3xl overflow-hidden shadow-2xl border border-black/[0.08] aspect-[16/9] sm:aspect-[21/9]">
             <Image
               src="/images/dubai-commercial-facility-management-hero.jpg"
@@ -103,7 +108,7 @@ export default function HomePage() {
                   <span>Licensed Dubai FZCO</span>
                 </div>
                 <p className="text-xs sm:text-sm font-semibold text-slate-900">
-                  Full-scope operational accountability across Dubai Silicon Oasis & UAE properties.
+                  Full-scope operational accountability and facility advisory across Dubai Silicon Oasis &amp; UAE properties.
                 </p>
               </div>
 
@@ -112,8 +117,8 @@ export default function HomePage() {
                   24/7
                 </div>
                 <div className="text-xs leading-snug">
-                  <div className="font-bold">Continuous Oversight</div>
-                  <div className="text-slate-400">Emergency & Planned Response</div>
+                  <div className="font-bold">Continuous Operational Support</div>
+                  <div className="text-slate-400">Emergency &amp; Planned Response in Dubai</div>
                 </div>
               </div>
             </div>
@@ -121,13 +126,13 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 2. SERVICES SECTION ("Our services at a glance" - Bento Grid) */}
+      {/* 2. SERVICES SECTION (H2 #1) */}
       <section className="py-16 sm:py-24 border-t border-black/[0.06] bg-white">
         <div className="max-w-[1500px] mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
-            label="SERVICES"
-            heading="Our services at a glance"
-            description="Make your day-to-day operations smoother, your assets safer, and your facility performance stronger."
+            label="SERVICE DISCIPLINES"
+            heading="Integrated facility management &amp; strategic operational advisory in Dubai"
+            description="Our integrated facility management solutions provide single-source accountability across Hard FM MEP engineering, soft services, asset preservation, and Dubai regulatory compliance."
           />
 
           <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -140,190 +145,144 @@ export default function HomePage() {
             ))}
           </div>
 
-          <div className="mt-12 p-8 rounded-3xl bg-[#f7f7f7] border border-black/[0.06] flex flex-col sm:flex-row items-center justify-between gap-6">
-            <div className="space-y-1 text-center sm:text-left">
-              <h3 className="text-lg font-bold text-slate-950">
-                Need customized services built specifically for your property?
-              </h3>
-              <p className="text-sm text-slate-600">
-                Our directors analyze your facility blueprints and create a tailored management proposal.
+          {/* Consultation Strip */}
+          <div className="mt-12 p-8 sm:p-10 rounded-3xl bg-slate-50 border border-black/[0.06] flex flex-col md:flex-row items-center justify-between gap-6">
+            <div className="space-y-1 max-w-xl text-center md:text-left">
+              <div className="text-lg font-bold text-slate-950">
+                Need customized facility management services built specifically for your property?
+              </div>
+              <p className="text-sm text-slate-600 font-normal">
+                Our FM advisory directors evaluate facility requirements, vendor contracts, and Dubai municipal compliance to design custom operational frameworks.
               </p>
             </div>
+
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-full text-xs font-semibold text-white bg-black hover:bg-slate-800 transition-all shrink-0 shadow-sm"
+              className="inline-flex items-center gap-2 px-7 py-3.5 text-xs font-semibold uppercase tracking-wider text-white bg-black hover:bg-slate-800 rounded-full shadow-md transition-all shrink-0"
             >
-              <span>Reach Out To Us</span>
-              <ArrowRight className="w-3.5 h-3.5" />
+              <span>Schedule Operational Review</span>
+              <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
         </div>
       </section>
 
-      {/* 3. PROCESS SECTION (Agencee 01-06 Framework) */}
+      {/* 3. METHODOLOGY SECTION (H2 #2) */}
       <section className="py-16 sm:py-24 border-t border-black/[0.06] bg-[#f7f7f7]">
         <div className="max-w-[1500px] mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
-            label="PROCESS"
-            heading="A structured framework for lasting facility reliability"
-            description="A simple, transparent methodology designed to assess, coordinate, govern, and enhance every dimension of your facility."
+            label="METHODOLOGY"
+            heading="Our 6-stage operational delivery framework in Dubai"
+            description="From initial audit to active operational governance, our phased methodology ensures seamless transition, CAFM implementation, and measurable OPEX cost reduction."
           />
 
           <div className="mt-12">
-            <ProcessTimeline showDetailedLink={true} />
+            <ProcessTimeline />
           </div>
         </div>
       </section>
 
-      {/* 4. BENEFITS SECTION (Asymmetric Bento Grid) */}
+      {/* 4. VALUE PROPOSITION SECTION (H2 #3) */}
       <section className="py-16 sm:py-24 border-t border-black/[0.06] bg-white">
         <div className="max-w-[1500px] mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
-            label="BENEFITS"
-            heading="Benefits that drive operational excellence"
-            description="Explore how our strategic management model eliminates operational friction and protects asset valuation."
+            label="WHY BLUE SPHERE"
+            heading="Proven facility management excellence and operational governance"
+            description="We bridge high-level facility advisory with disciplined on-site maintenance to keep modern UAE properties efficient, safe, and fully compliant."
           />
 
-          <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-6">
-            {/* Bento Card 1: Proven Expertise (7 cols) */}
-            <div className="lg:col-span-7 p-8 sm:p-10 rounded-3xl bg-[#f7f7f7] border border-black/[0.06] flex flex-col justify-between hover:border-black/20 transition-all">
-              <div className="space-y-4">
-                <span className="text-[11px] font-bold uppercase tracking-widest text-slate-400 bg-white px-3 py-1 rounded-full border border-black/5">
-                  Strategic Foundation
-                </span>
-                <h3 className="text-2xl sm:text-3xl font-bold text-slate-950">
-                  Proven UAE Expertise & Licensing
-                </h3>
-                <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
-                  Operate with complete peace of mind. As a registered Dubai FZCO, Blue Sphere provides certified operational governance conforming with Dubai Municipality, Civil Defense, and UAE safety regulations.
-                </p>
+          <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {/* Card 1 */}
+            <div className="p-8 rounded-3xl bg-[#f7f7f7] border border-black/[0.06] space-y-4 hover:border-black/20 transition-all duration-300">
+              <div className="w-12 h-12 rounded-2xl bg-white border border-black/[0.06] flex items-center justify-center font-bold text-blue-600 shadow-xs">
+                FZCO
               </div>
-
-              <div className="pt-8 grid grid-cols-2 gap-4">
-                <div className="bg-white p-5 rounded-2xl border border-black/5">
-                  <div className="text-2xl font-bold text-slate-950">100%</div>
-                  <div className="text-xs text-slate-500 mt-1">Regulatory Compliance</div>
-                </div>
-                <div className="bg-white p-5 rounded-2xl border border-black/5">
-                  <div className="text-2xl font-bold text-slate-950">Zero</div>
-                  <div className="text-xs text-slate-500 mt-1">Operational Blindspots</div>
-                </div>
+              <div className="text-xl font-bold text-slate-950">
+                Proven UAE Expertise &amp; Licensing
               </div>
+              <p className="text-sm text-slate-600 leading-relaxed font-normal">
+                Licensed Free Zone Company based in Dubai Digital Park, Dubai Silicon Oasis, operating under strict Dubai Civil Defense and municipal standards.
+              </p>
             </div>
 
-            {/* Bento Card 2: Measurable Impact (5 cols) */}
-            <div className="lg:col-span-5 p-8 sm:p-10 rounded-3xl bg-black text-white flex flex-col justify-between shadow-xl">
-              <div className="space-y-4">
-                <span className="text-[11px] font-bold uppercase tracking-widest text-white/70 bg-white/10 px-3 py-1 rounded-full border border-white/10">
-                  Accountability
-                </span>
-                <h3 className="text-2xl sm:text-3xl font-bold text-white">
-                  Measurable SLA Impact
-                </h3>
-                <p className="text-slate-300 text-sm leading-relaxed">
-                  We track performance metrics, audit contractor delivery, and ensure disciplined asset preservation across every operational discipline.
-                </p>
+            {/* Card 2 */}
+            <div className="p-8 rounded-3xl bg-slate-950 text-white space-y-4 shadow-xl">
+              <div className="w-12 h-12 rounded-2xl bg-white/10 flex items-center justify-center font-bold text-blue-400">
+                KPI
               </div>
-
-              <div className="pt-8">
-                <div className="bg-white/10 backdrop-blur-md p-5 rounded-2xl border border-white/10 space-y-2">
-                  <div className="flex items-center justify-between text-xs text-slate-300 font-semibold">
-                    <span>Vendor Oversight Score</span>
-                    <span className="text-emerald-400 font-bold">99.4%</span>
-                  </div>
-                  <div className="w-full bg-white/20 h-2 rounded-full overflow-hidden">
-                    <div className="bg-emerald-400 h-full w-[99.4%]" />
-                  </div>
-                </div>
+              <div className="text-xl font-bold text-white">
+                Measurable SLA Impact
               </div>
+              <p className="text-sm text-slate-300 leading-relaxed font-normal">
+                Rigorous vendor auditing and automated CAFM tracking that reduce incident response times and lower property operational expenditures by 15–25%.
+              </p>
             </div>
 
-            {/* Bento Card 3: Single Point of Contact (5 cols) */}
-            <div className="lg:col-span-5 p-8 sm:p-10 rounded-3xl bg-[#f7f7f7] border border-black/[0.06] flex flex-col justify-between hover:border-black/20 transition-all">
-              <div className="space-y-3">
-                <span className="text-[11px] font-bold uppercase tracking-widest text-slate-400 bg-white px-3 py-1 rounded-full border border-black/5">
-                  Efficiency
-                </span>
-                <h3 className="text-xl sm:text-2xl font-bold text-slate-950">
-                  Single Point of Accountability
-                </h3>
-                <p className="text-slate-600 text-sm leading-relaxed">
-                  No more juggling ten different service contractors. Blue Sphere acts as your unified operational interface, streamlining all communication.
-                </p>
+            {/* Card 3 */}
+            <div className="p-8 rounded-3xl bg-[#f7f7f7] border border-black/[0.06] space-y-4 hover:border-black/20 transition-all duration-300">
+              <div className="w-12 h-12 rounded-2xl bg-white border border-black/[0.06] flex items-center justify-center font-bold text-slate-900 shadow-xs">
+                100%
               </div>
-
-              <div className="pt-6 flex items-center gap-2 text-xs font-bold text-blue-600">
-                <span>Unified Governance Blueprint</span>
-                <ArrowRight className="w-4 h-4" />
+              <div className="text-xl font-bold text-slate-950">
+                Single Point of Accountability
               </div>
+              <p className="text-sm text-slate-600 leading-relaxed font-normal">
+                One dedicated management team managing all MEP engineering, janitorial, security, and statutory life-safety maintenance contracts.
+              </p>
             </div>
 
-            {/* Bento Card 4: Long-Term Value & ESG (7 cols) */}
-            <div className="lg:col-span-7 p-8 sm:p-10 rounded-3xl bg-[#f7f7f7] border border-black/[0.06] flex flex-col justify-between hover:border-black/20 transition-all">
-              <div className="space-y-3">
-                <span className="text-[11px] font-bold uppercase tracking-widest text-slate-400 bg-white px-3 py-1 rounded-full border border-black/5">
-                  Sustainability
-                </span>
-                <h3 className="text-xl sm:text-2xl font-bold text-slate-950">
-                  Long-Term Asset Preservation & Sustainability
-                </h3>
-                <p className="text-slate-600 text-sm leading-relaxed">
-                  Proactive maintenance routines, resource conservation audits, and planned lifecycle strategies that protect and enhance capital property valuations over decades.
-                </p>
+            {/* Card 4 */}
+            <div className="p-8 rounded-3xl bg-[#f7f7f7] border border-black/[0.06] space-y-4 hover:border-black/20 transition-all duration-300">
+              <div className="w-12 h-12 rounded-2xl bg-white border border-black/[0.06] flex items-center justify-center font-bold text-emerald-600 shadow-xs">
+                ESG
               </div>
-
-              <div className="pt-6 grid grid-cols-3 gap-3 text-center">
-                <div className="bg-white p-3.5 rounded-2xl border border-black/5 text-xs font-bold text-slate-800">
-                  Energy Audits
-                </div>
-                <div className="bg-white p-3.5 rounded-2xl border border-black/5 text-xs font-bold text-slate-800">
-                  Capex Planning
-                </div>
-                <div className="bg-white p-3.5 rounded-2xl border border-black/5 text-xs font-bold text-slate-800">
-                  Lifecycle Tracking
-                </div>
+              <div className="text-xl font-bold text-slate-950">
+                Asset Preservation &amp; Sustainability
               </div>
+              <p className="text-sm text-slate-600 leading-relaxed font-normal">
+                Comprehensive DEWA energy audits, HVAC retro-commissioning, and RERA reserve fund studies protecting long-term capital valuation.
+              </p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* 5. COMPARISON SECTION (Agencee Signature: Blue Sphere vs Traditional FM) */}
+      {/* 5. COMPARISON SECTION (H2 #4) */}
       <section className="py-16 sm:py-24 border-t border-black/[0.06] bg-[#f7f7f7]">
         <div className="max-w-[1500px] mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
-            label="COMPARISON"
-            heading="See how Blue Sphere outperforms traditional FM"
-            description="Clear differences between our integrated governance approach and fragmented, old-fashioned service models."
+            label="COMPARATIVE ADVANTAGE"
+            heading="How our integrated facility management model differs"
+            description="Compare our unified facility advisory and operational support model against conventional reactive vendor arrangements in Dubai."
           />
 
-          <div className="mt-12 grid grid-cols-1 lg:grid-cols-2 gap-6">
-            {/* Column 1: Blue Sphere (Highlight Card) */}
-            <div className="p-8 sm:p-12 rounded-3xl bg-white border border-black/10 shadow-xl relative overflow-hidden">
-              <div className="flex items-center justify-between pb-6 mb-8 border-b border-slate-100">
+          <div className="mt-12 grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
+            {/* The Blue Sphere Way */}
+            <div className="p-8 sm:p-12 rounded-3xl bg-white border-2 border-blue-600/30 shadow-xl space-y-6">
+              <div className="flex items-center justify-between">
                 <div>
-                  <div className="text-xs font-bold uppercase tracking-widest text-blue-600">Our Model</div>
-                  <h3 className="text-2xl sm:text-3xl font-bold text-slate-950 mt-1">Blue Sphere Approach</h3>
+                  <div className="text-xs font-bold uppercase tracking-widest text-blue-600">The Modern Model</div>
+                  <div className="text-2xl sm:text-3xl font-bold text-slate-950 mt-1">Blue Sphere Approach</div>
                 </div>
-                <span className="px-3.5 py-1 rounded-full text-xs font-bold bg-blue-50 text-blue-700 border border-blue-200">
-                  Modern & Accountable
+                <span className="px-3.5 py-1 rounded-full text-xs font-semibold bg-blue-100 text-blue-700">
+                  Unified Oversight
                 </span>
               </div>
 
               <ul className="space-y-4">
                 {[
-                  "Dedicated operational governance & single point of contact",
-                  "Proactive preventative maintenance routines that prevent costly downtime",
-                  "Transparent, real-time SLA metrics with digital verification logs",
-                  "Tailored solutions built specifically for your sector environment",
-                  "Registered Dubai FZCO license with full UAE compliance adherence",
-                  "Sustainability & lifecycle asset preservation programs",
+                  "Single-point SLA & KPI accountability across all Hard & Soft FM maintenance vendors",
+                  "Structured standard operating procedures (SOP) tailored to property environment",
+                  "Transparent digital CAFM ticketing with real-time operational reporting",
+                  "Preventive maintenance (PPM) optimization lowering asset lifecycle breakdown costs",
+                  "Guaranteed audit readiness for Dubai Municipality and Dubai Civil Defense codes",
+                  "Proactive advisory and multi-year reserve fund planning for asset appreciation",
                 ].map((item, i) => (
                   <li key={i} className="flex items-start gap-3.5">
-                    <div className="w-5 h-5 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0 mt-0.5">
+                    <div className="w-5 h-5 rounded-full bg-blue-50 text-blue-600 flex items-center justify-center shrink-0 mt-0.5">
                       <Check className="w-3.5 h-3.5 stroke-[3]" />
                     </div>
-                    <span className="text-sm sm:text-base font-semibold text-slate-800 leading-snug">
+                    <span className="text-sm sm:text-base text-slate-800 leading-snug font-medium">
                       {item}
                     </span>
                   </li>
@@ -331,12 +290,12 @@ export default function HomePage() {
               </ul>
             </div>
 
-            {/* Column 2: Traditional FM */}
-            <div className="p-8 sm:p-12 rounded-3xl bg-white/60 border border-black/[0.06] text-slate-600">
-              <div className="flex items-center justify-between pb-6 mb-8 border-b border-slate-200">
+            {/* The Traditional Way */}
+            <div className="p-8 sm:p-12 rounded-3xl bg-white border border-black/[0.08] shadow-sm space-y-6">
+              <div className="flex items-center justify-between">
                 <div>
                   <div className="text-xs font-bold uppercase tracking-widest text-slate-400">The Alternative</div>
-                  <h3 className="text-2xl sm:text-3xl font-bold text-slate-700 mt-1">Traditional FM Vendors</h3>
+                  <div className="text-2xl sm:text-3xl font-bold text-slate-700 mt-1">Traditional FM Vendors</div>
                 </div>
                 <span className="px-3.5 py-1 rounded-full text-xs font-semibold bg-slate-200 text-slate-600">
                   Outdated Model
@@ -367,13 +326,13 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 6. SECTORS SECTION (Specialized Environments) */}
+      {/* 6. SECTORS SECTION (H2 #5) */}
       <section className="py-16 sm:py-24 border-t border-black/[0.06] bg-white">
         <div className="max-w-[1500px] mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             label="SECTORS"
-            heading="Precision across diverse property environments"
-            description="Explore our specialized facility management services tailored to the operational demands of each industry sector."
+            heading="Facility management across diverse property environments in Dubai"
+            description="Explore our specialized facility management services tailored to the operational demands of commercial towers, industrial logistics, healthcare clinics, leisure clubs, and public parks."
           />
 
           <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -384,7 +343,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 7. FAQ SECTION (Agencee Interactive Accordion) */}
+      {/* 7. FAQ SECTION (H2 #6) */}
       <section className="py-16 sm:py-24 border-t border-black/[0.06] bg-[#f7f7f7]">
         <div className="max-w-[1500px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
@@ -397,7 +356,7 @@ export default function HomePage() {
                 Frequently Asked Questions
               </h2>
               <p className="text-slate-600 text-base leading-relaxed font-normal">
-                Everything you need to know about our facilities management models, Dubai regulatory licensing, and operational workflows.
+                Everything you need to know about our integrated facility management models, Dubai regulatory licensing, and operational workflows.
               </p>
 
               <div className="pt-4">
@@ -411,7 +370,7 @@ export default function HomePage() {
               </div>
             </div>
 
-            {/* Right Accordion Column */}
+            {/* Right Accordion Column - All Answers Preserved in SSR HTML */}
             <div className="lg:col-span-7 space-y-4">
               {faqs.map((faq, index) => {
                 const isOpen = openFaq === index;
@@ -425,23 +384,27 @@ export default function HomePage() {
                       type="button"
                       onClick={() => setOpenFaq(isOpen ? null : index)}
                       className="w-full flex items-center justify-between text-left gap-4"
+                      aria-expanded={isOpen}
                     >
                       <span className="text-base sm:text-lg font-bold text-slate-950">
                         {faq.q}
                       </span>
                       <div className="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center shrink-0">
                         <ChevronDown
-                          className={`w-4 h-4 text-slate-600 transition-transform duration-200 ${isOpen ? "rotate-180" : ""
-                            }`}
+                          className={`w-4 h-4 text-slate-600 transition-transform duration-200 ${
+                            isOpen ? "rotate-180" : ""
+                          }`}
                         />
                       </div>
                     </button>
 
-                    {isOpen && (
-                      <div className="pt-4 mt-4 border-t border-slate-100 text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
-                        {faq.a}
-                      </div>
-                    )}
+                    <div
+                      className={`pt-4 mt-4 border-t border-slate-100 text-sm sm:text-base text-slate-600 leading-relaxed font-normal transition-all duration-300 ${
+                        isOpen ? "block opacity-100" : "hidden lg:block lg:sr-only"
+                      }`}
+                    >
+                      {faq.a}
+                    </div>
                   </div>
                 );
               })}
@@ -450,7 +413,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 8. BOTTOM CTA CARD (Agencee Showcase Banner) */}
+      {/* 8. BOTTOM CTA SECTION (H2 #7) */}
       <CTASection />
     </div>
   );
