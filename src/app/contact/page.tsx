@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/images/dubai-fm-advisory-consultancy-boardroom.jpg",
+        url: "/images/dubai-fm-advisory-consultancy-boardroom.webp",
         width: 1200,
         height: 630,
         alt: "Contact Blue Sphere Dubai Head Office",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     description:
       "Contact Blue Sphere Facilities Management FZCO at Dubai Digital Park, Dubai Silicon Oasis. Phone +971 50 743 7972 or email info@bluespherefzco.com.",
     images: [
-      "/images/dubai-fm-advisory-consultancy-boardroom.jpg",
+      "/images/dubai-fm-advisory-consultancy-boardroom.webp",
     ],
   },
 };

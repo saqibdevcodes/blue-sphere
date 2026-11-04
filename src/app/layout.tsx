@@ -24,11 +24,11 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(COMPANY_INFO.contact.websiteUrl),
   title: {
-    default: "Facility Management & Advisory Dubai | Blue Sphere",
+    default: "Integrated Facility Management & Advisory Dubai UAE",
     template: "%s",
   },
   description:
-    "Licensed Dubai FZCO delivering Integrated Facility Management (IFM), strategic FM advisory, safety compliance & operational support across the UAE.",
+    "Licensed Dubai FZCO delivering Integrated Facility Management (IFM), strategic FM advisory, safety compliance and operational support across the UAE.",
   keywords: [
     "Facilities Management Dubai",
     "FM Advisory UAE",
@@ -74,7 +74,7 @@ export const metadata: Metadata = {
     siteName: COMPANY_INFO.name,
     images: [
       {
-        url: "/images/dubai-commercial-facility-management-hero.jpg",
+        url: "/images/dubai-commercial-facility-management-hero.webp",
         width: 1200,
         height: 630,
         alt: "Blue Sphere Facilities Management Dubai Head Office",
@@ -87,7 +87,7 @@ export const metadata: Metadata = {
     description:
       "Licensed Dubai FZCO delivering Integrated Facility Management (IFM), strategic FM advisory, safety compliance & operational support across the UAE.",
     images: [
-      "/images/dubai-commercial-facility-management-hero.jpg",
+      "/images/dubai-commercial-facility-management-hero.webp",
     ],
   },
   robots: {

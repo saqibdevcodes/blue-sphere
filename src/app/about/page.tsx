@@ -3,10 +3,13 @@ import Image from "next/image";
 import Link from "next/link";
 import { Metadata } from "next";
 import {
+  MapPin,
   ShieldCheck,
+  CheckCircle2,
   ArrowRight,
   Compass,
   Eye,
+  Award
 } from "lucide-react";
 import { PageHero } from "@/components/common/PageHero";
 import { SectionHeading } from "@/components/common/SectionHeading";
@@ -217,7 +220,13 @@ export default function AboutPage() {
 
           <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {COMPANY_INFO.coreValues.map((value, idx) => (
-              <ValueCard key={value.id} id={value.id} title={value.title} description={value.description} index={idx} />
+              <ValueCard
+                key={value.id}
+                id={value.id}
+                title={value.title}
+                description={value.description}
+                index={idx}
+              />
             ))}
           </div>
         </div>

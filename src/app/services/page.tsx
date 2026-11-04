@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/images/dubai-fm-advisory-consultancy-boardroom.jpg",
+        url: "/images/dubai-fm-advisory-consultancy-boardroom.webp",
         width: 1200,
         height: 630,
         alt: "Blue Sphere Facility Management Services Dubai",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     description:
       "Explore comprehensive facility management solutions in Dubai: integrated IFM, strategic advisory, operational oversight, and safety compliance.",
     images: [
-      "/images/dubai-fm-advisory-consultancy-boardroom.jpg",
+      "/images/dubai-fm-advisory-consultancy-boardroom.webp",
     ],
   },
 };

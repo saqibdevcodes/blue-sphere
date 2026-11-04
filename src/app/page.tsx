@@ -1,6 +1,4 @@
-"use client";
-
-import React, { useState } from "react";
+import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -20,7 +18,6 @@ import { SECTORS_DATA } from "@/data/sectors";
 import { HOME_FAQS } from "@/data/faqs";
 
 export default function HomePage() {
-  const [openFaq, setOpenFaq] = useState<number | null>(0);
   const faqs = HOME_FAQS;
 
   return (
@@ -40,17 +37,17 @@ export default function HomePage() {
             {/* Exactly ONE H1 per page: Keyword aligned with body content */}
             <h1 className="text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-slate-950 leading-[1.06]">
               Integrated Facility Management,{" "}
-              <span className="text-blue-600">Advisory &amp; Operational Support</span>{" "}
+              <span className="text-blue-700">Advisory &amp; Operational Support</span>{" "}
               in Dubai
             </h1>
 
             {/* Visual Brand Tagline */}
-            <p className="text-xs sm:text-sm font-bold uppercase tracking-widest text-slate-500">
+            <p className="text-xs sm:text-sm font-bold uppercase tracking-widest text-slate-600">
               Professional Facilities. Smarter Operations. Lasting Value.
             </p>
 
             {/* Description incorporating target keywords */}
-            <p className="text-base sm:text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed font-normal">
+            <p className="text-base sm:text-xl text-slate-700 max-w-3xl mx-auto leading-relaxed font-normal">
               Blue Sphere delivers next-generation integrated facility management (IFM), strategic FM advisory, and 24/7 operational support across Dubai and the UAE. We unify Hard &amp; Soft FM maintenance under single-point SLA accountability to protect institutional real estate investments.
             </p>
 
@@ -73,17 +70,17 @@ export default function HomePage() {
             </div>
 
             {/* Stat Badges Strip */}
-            <div className="pt-6 inline-flex flex-wrap items-center justify-center gap-3 sm:gap-6 text-xs text-slate-600 font-medium bg-white/80 backdrop-blur-md px-6 py-2.5 rounded-full border border-black/[0.05] shadow-sm">
+            <div className="pt-6 inline-flex flex-wrap items-center justify-center gap-3 sm:gap-6 text-xs text-slate-700 font-medium bg-white/80 backdrop-blur-md px-6 py-2.5 rounded-full border border-black/[0.05] shadow-sm">
               <span className="flex items-center gap-1.5 font-bold text-slate-900">
-                <span className="text-blue-600">50+</span> Managed Environments
+                <span className="text-blue-700">50+</span> Managed Environments
               </span>
               <span className="text-slate-300 hidden sm:inline">•</span>
               <span className="flex items-center gap-1.5 font-bold text-slate-900">
-                <span className="text-blue-600">98%</span> Client Retention
+                <span className="text-blue-700">98%</span> Client Retention
               </span>
               <span className="text-slate-300 hidden sm:inline">•</span>
               <span className="flex items-center gap-1.5 font-bold text-slate-900">
-                <span className="text-blue-600">12+</span> Years Leadership
+                <span className="text-blue-700">12+</span> Years Leadership
               </span>
             </div>
           </div>
@@ -91,10 +88,13 @@ export default function HomePage() {
           {/* Hero Visual Showcase Card */}
           <div className="mt-12 sm:mt-16 relative rounded-3xl overflow-hidden shadow-2xl border border-black/[0.08] aspect-[16/9] sm:aspect-[21/9]">
             <Image
-              src="/images/dubai-commercial-facility-management-hero.jpg"
+              src="/images/dubai-commercial-facility-management-hero.webp"
               alt="Blue Sphere Facilities Management - Integrated Commercial Facility Operations Dubai UAE"
               fill
               priority
+              fetchPriority="high"
+              loading="eager"
+              decoding="async"
               sizes="100vw"
               className="object-cover object-center"
             />
@@ -103,7 +103,7 @@ export default function HomePage() {
             {/* Floating Glass Chips inside Showcase */}
             <div className="absolute bottom-6 left-6 right-6 sm:bottom-10 sm:left-10 sm:right-10 flex flex-col sm:flex-row items-start sm:items-end justify-between gap-4">
               <div className="bg-white/95 backdrop-blur-md p-4 sm:p-5 rounded-2xl border border-black/5 shadow-xl max-w-sm">
-                <div className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-blue-600 mb-1">
+                <div className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-blue-700 mb-1">
                   <ShieldCheck className="w-4 h-4" />
                   <span>Licensed Dubai FZCO</span>
                 </div>
@@ -113,12 +113,12 @@ export default function HomePage() {
               </div>
 
               <div className="bg-black/85 backdrop-blur-md p-4 sm:p-5 rounded-2xl border border-white/10 text-white shadow-xl flex items-center gap-4">
-                <div className="text-2xl sm:text-3xl font-extrabold text-blue-400">
+                <div className="text-2xl sm:text-3xl font-extrabold text-sky-300">
                   24/7
                 </div>
                 <div className="text-xs leading-snug">
-                  <div className="font-bold">Continuous Operational Support</div>
-                  <div className="text-slate-400">Emergency &amp; Planned Response in Dubai</div>
+                  <div className="font-bold text-white">Continuous Operational Support</div>
+                  <div className="text-slate-300">Emergency &amp; Planned Response in Dubai</div>
                 </div>
               </div>
             </div>
@@ -151,7 +151,7 @@ export default function HomePage() {
               <div className="text-lg font-bold text-slate-950">
                 Need customized facility management services built specifically for your property?
               </div>
-              <p className="text-sm text-slate-600 font-normal">
+              <p className="text-sm text-slate-700 font-normal">
                 Our FM advisory directors evaluate facility requirements, vendor contracts, and Dubai municipal compliance to design custom operational frameworks.
               </p>
             </div>
@@ -194,20 +194,20 @@ export default function HomePage() {
           <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {/* Card 1 */}
             <div className="p-8 rounded-3xl bg-[#f7f7f7] border border-black/[0.06] space-y-4 hover:border-black/20 transition-all duration-300">
-              <div className="w-12 h-12 rounded-2xl bg-white border border-black/[0.06] flex items-center justify-center font-bold text-blue-600 shadow-xs">
+              <div className="w-12 h-12 rounded-2xl bg-white border border-black/[0.06] flex items-center justify-center font-bold text-blue-700 shadow-xs">
                 FZCO
               </div>
               <div className="text-xl font-bold text-slate-950">
                 Proven UAE Expertise &amp; Licensing
               </div>
-              <p className="text-sm text-slate-600 leading-relaxed font-normal">
+              <p className="text-sm text-slate-700 leading-relaxed font-normal">
                 Licensed Free Zone Company based in Dubai Digital Park, Dubai Silicon Oasis, operating under strict Dubai Civil Defense and municipal standards.
               </p>
             </div>
 
             {/* Card 2 */}
             <div className="p-8 rounded-3xl bg-slate-950 text-white space-y-4 shadow-xl">
-              <div className="w-12 h-12 rounded-2xl bg-white/10 flex items-center justify-center font-bold text-blue-400">
+              <div className="w-12 h-12 rounded-2xl bg-white/10 flex items-center justify-center font-bold text-sky-300">
                 KPI
               </div>
               <div className="text-xl font-bold text-white">
@@ -226,20 +226,20 @@ export default function HomePage() {
               <div className="text-xl font-bold text-slate-950">
                 Single Point of Accountability
               </div>
-              <p className="text-sm text-slate-600 leading-relaxed font-normal">
+              <p className="text-sm text-slate-700 leading-relaxed font-normal">
                 One dedicated management team managing all MEP engineering, janitorial, security, and statutory life-safety maintenance contracts.
               </p>
             </div>
 
             {/* Card 4 */}
             <div className="p-8 rounded-3xl bg-[#f7f7f7] border border-black/[0.06] space-y-4 hover:border-black/20 transition-all duration-300">
-              <div className="w-12 h-12 rounded-2xl bg-white border border-black/[0.06] flex items-center justify-center font-bold text-emerald-600 shadow-xs">
+              <div className="w-12 h-12 rounded-2xl bg-white border border-black/[0.06] flex items-center justify-center font-bold text-emerald-700 shadow-xs">
                 ESG
               </div>
               <div className="text-xl font-bold text-slate-950">
                 Asset Preservation &amp; Sustainability
               </div>
-              <p className="text-sm text-slate-600 leading-relaxed font-normal">
+              <p className="text-sm text-slate-700 leading-relaxed font-normal">
                 Comprehensive DEWA energy audits, HVAC retro-commissioning, and RERA reserve fund studies protecting long-term capital valuation.
               </p>
             </div>
@@ -261,10 +261,10 @@ export default function HomePage() {
             <div className="p-8 sm:p-12 rounded-3xl bg-white border-2 border-blue-600/30 shadow-xl space-y-6">
               <div className="flex items-center justify-between">
                 <div>
-                  <div className="text-xs font-bold uppercase tracking-widest text-blue-600">The Modern Model</div>
+                  <div className="text-xs font-bold uppercase tracking-widest text-blue-700">The Modern Model</div>
                   <div className="text-2xl sm:text-3xl font-bold text-slate-950 mt-1">Blue Sphere Approach</div>
                 </div>
-                <span className="px-3.5 py-1 rounded-full text-xs font-semibold bg-blue-100 text-blue-700">
+                <span className="px-3.5 py-1 rounded-full text-xs font-semibold bg-blue-100 text-blue-800">
                   Unified Oversight
                 </span>
               </div>
@@ -279,7 +279,7 @@ export default function HomePage() {
                   "Proactive advisory and multi-year reserve fund planning for asset appreciation",
                 ].map((item, i) => (
                   <li key={i} className="flex items-start gap-3.5">
-                    <div className="w-5 h-5 rounded-full bg-blue-50 text-blue-600 flex items-center justify-center shrink-0 mt-0.5">
+                    <div className="w-5 h-5 rounded-full bg-blue-50 text-blue-700 flex items-center justify-center shrink-0 mt-0.5">
                       <Check className="w-3.5 h-3.5 stroke-[3]" />
                     </div>
                     <span className="text-sm sm:text-base text-slate-800 leading-snug font-medium">
@@ -294,10 +294,10 @@ export default function HomePage() {
             <div className="p-8 sm:p-12 rounded-3xl bg-white border border-black/[0.08] shadow-sm space-y-6">
               <div className="flex items-center justify-between">
                 <div>
-                  <div className="text-xs font-bold uppercase tracking-widest text-slate-400">The Alternative</div>
+                  <div className="text-xs font-bold uppercase tracking-widest text-slate-500">The Alternative</div>
                   <div className="text-2xl sm:text-3xl font-bold text-slate-700 mt-1">Traditional FM Vendors</div>
                 </div>
-                <span className="px-3.5 py-1 rounded-full text-xs font-semibold bg-slate-200 text-slate-600">
+                <span className="px-3.5 py-1 rounded-full text-xs font-semibold bg-slate-200 text-slate-700">
                   Outdated Model
                 </span>
               </div>
@@ -312,10 +312,10 @@ export default function HomePage() {
                   "Short-term fixes that degrade overall facility lifespan",
                 ].map((item, i) => (
                   <li key={i} className="flex items-start gap-3.5 opacity-75">
-                    <div className="w-5 h-5 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center shrink-0 mt-0.5">
+                    <div className="w-5 h-5 rounded-full bg-rose-100 text-rose-700 flex items-center justify-center shrink-0 mt-0.5">
                       <X className="w-3.5 h-3.5 stroke-[3]" />
                     </div>
-                    <span className="text-sm sm:text-base text-slate-600 leading-snug">
+                    <span className="text-sm sm:text-base text-slate-700 leading-snug">
                       {item}
                     </span>
                   </li>
@@ -343,7 +343,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 7. FAQ SECTION (H2 #6) */}
+      {/* 7. FAQ SECTION (H2 #6) - Native Zero-JS <details>/<summary> for 100% Crawlability */}
       <section className="py-16 sm:py-24 border-t border-black/[0.06] bg-[#f7f7f7]">
         <div className="max-w-[1500px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
@@ -355,14 +355,14 @@ export default function HomePage() {
               <h2 className="text-3xl sm:text-4xl font-bold text-slate-950 tracking-tight leading-tight">
                 Frequently Asked Questions
               </h2>
-              <p className="text-slate-600 text-base leading-relaxed font-normal">
+              <p className="text-slate-700 text-base leading-relaxed font-normal">
                 Everything you need to know about our integrated facility management models, Dubai regulatory licensing, and operational workflows.
               </p>
 
               <div className="pt-4">
                 <Link
                   href="/contact"
-                  className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-slate-950 hover:text-blue-600 transition-colors"
+                  className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-slate-950 hover:text-blue-700 transition-colors"
                 >
                   <span>Have more specific questions? Contact Us</span>
                   <ArrowRight className="w-4 h-4" />
@@ -370,44 +370,28 @@ export default function HomePage() {
               </div>
             </div>
 
-            {/* Right Accordion Column - All Answers Preserved in SSR HTML */}
+            {/* Right Accordion Column - Native <details>/<summary> */}
             <div className="lg:col-span-7 space-y-4">
-              {faqs.map((faq, index) => {
-                const isOpen = openFaq === index;
-
-                return (
-                  <div
-                    key={index}
-                    className="p-6 sm:p-7 rounded-3xl bg-white border border-black/[0.06] transition-all"
-                  >
-                    <button
-                      type="button"
-                      onClick={() => setOpenFaq(isOpen ? null : index)}
-                      className="w-full flex items-center justify-between text-left gap-4"
-                      aria-expanded={isOpen}
-                    >
-                      <span className="text-base sm:text-lg font-bold text-slate-950">
-                        {faq.q}
-                      </span>
-                      <div className="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center shrink-0">
-                        <ChevronDown
-                          className={`w-4 h-4 text-slate-600 transition-transform duration-200 ${
-                            isOpen ? "rotate-180" : ""
-                          }`}
-                        />
-                      </div>
-                    </button>
-
-                    <div
-                      className={`pt-4 mt-4 border-t border-slate-100 text-sm sm:text-base text-slate-600 leading-relaxed font-normal transition-all duration-300 ${
-                        isOpen ? "block opacity-100" : "hidden lg:block lg:sr-only"
-                      }`}
-                    >
-                      {faq.a}
+              {faqs.map((faq, index) => (
+                <details
+                  key={index}
+                  open={index === 0}
+                  className="group p-6 sm:p-7 rounded-3xl bg-white border border-black/[0.06] transition-all"
+                >
+                  <summary className="w-full flex items-center justify-between text-left gap-4 cursor-pointer list-none select-none">
+                    <span className="text-base sm:text-lg font-bold text-slate-950 group-hover:text-blue-700 transition-colors">
+                      {faq.q}
+                    </span>
+                    <div className="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center shrink-0 group-open:bg-blue-50 group-open:text-blue-700 transition-colors">
+                      <ChevronDown className="w-4 h-4 text-slate-600 group-open:rotate-180 transition-transform duration-200" />
                     </div>
+                  </summary>
+
+                  <div className="pt-4 mt-4 border-t border-slate-100 text-sm sm:text-base text-slate-700 leading-relaxed font-normal">
+                    {faq.a}
                   </div>
-                );
-              })}
+                </details>
+              ))}
             </div>
           </div>
         </div>

@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/images/dubai-facility-management-sectors-infrastructure.jpg",
+        url: "/images/dubai-facility-management-sectors-infrastructure.webp",
         width: 1200,
         height: 630,
         alt: "Facility Management Sectors Dubai",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     description:
       "Specialized facility management across commercial towers, logistics warehouses, healthcare clinics, leisure clubs, and public parks in Dubai.",
     images: [
-      "/images/dubai-facility-management-sectors-infrastructure.jpg",
+      "/images/dubai-facility-management-sectors-infrastructure.webp",
     ],
   },
 };

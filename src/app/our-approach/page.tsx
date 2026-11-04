@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/images/dubai-facility-management-operations-methodology.jpg",
+        url: "/images/dubai-facility-management-operations-methodology.webp",
         width: 1200,
         height: 630,
         alt: "Blue Sphere Facility Management Methodology Dubai",
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     description:
       "Discover Blue Sphere's structured 6-stage facility management methodology: from audit and discovery to CAFM governance and OPEX cost reduction.",
     images: [
-      "/images/dubai-facility-management-operations-methodology.jpg",
+      "/images/dubai-facility-management-operations-methodology.webp",
     ],
   },
 };

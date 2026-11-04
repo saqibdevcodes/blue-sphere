@@ -109,6 +109,7 @@ export function ProcessTimeline() {
                   </div>
                   <span
                     className={`text-3xl font-extrabold tracking-tight transition-colors ${theme.stepNumber}`}
+                    aria-hidden="true"
                   >
                     {step.step}
                   </span>

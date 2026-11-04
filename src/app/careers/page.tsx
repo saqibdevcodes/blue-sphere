@@ -1,6 +1,6 @@
 import React from "react";
-import { Metadata } from "next";
 import Link from "next/link";
+import { Metadata } from "next";
 import {
   ShieldCheck,
   Briefcase,
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/images/dubai-facility-management-careers-team.jpg",
+        url: "/images/dubai-facility-management-careers-team.webp",
         width: 1200,
         height: 630,
         alt: "Careers at Blue Sphere Facilities Management Dubai",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     description:
       "Explore career opportunities with Blue Sphere Facilities Management FZCO in Dubai. Join our operations, FM advisory, and engineering teams.",
     images: [
-      "/images/dubai-facility-management-careers-team.jpg",
+      "/images/dubai-facility-management-careers-team.webp",
     ],
   },
 };

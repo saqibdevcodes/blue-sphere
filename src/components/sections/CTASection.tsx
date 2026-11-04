@@ -20,9 +20,11 @@ export function CTASection({
           {/* Subtle architectural background texture with non-empty descriptive alt */}
           <div className="absolute inset-0 z-0">
             <Image
-              src="/images/dubai-commercial-facility-management-hero.jpg"
-              alt="Modern commercial towers in Dubai managed by Blue Sphere Facilities Management FZCO"
+              src="/images/dubai-commercial-facility-management-hero.webp"
+              alt="Modern commercial office towers in Dubai managed by Blue Sphere Facilities Management FZCO"
               fill
+              loading="lazy"
+              decoding="async"
               sizes="100vw"
               className="object-cover object-center opacity-20"
             />
@@ -33,7 +35,7 @@ export function CTASection({
           <div className="relative z-10 max-w-3xl mx-auto text-center space-y-6">
             <div className="inline-flex">
               <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-[11px] font-bold tracking-widest uppercase bg-white/10 text-white/90 border border-white/15 backdrop-blur-md">
-                <ShieldCheck className="w-3.5 h-3.5 text-blue-400" />
+                <ShieldCheck className="w-3.5 h-3.5 text-sky-300" />
                 <span>Dubai Silicon Oasis • UAE Licensed FZCO</span>
               </span>
             </div>
@@ -42,11 +44,11 @@ export function CTASection({
               {title}
             </h2>
 
-            <p className="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed font-normal">
+            <p className="text-base sm:text-lg text-slate-200 max-w-2xl mx-auto leading-relaxed font-normal">
               {subtitle}
             </p>
 
-            {/* Dual Pill Buttons */}
+            {/* Dual Pill Buttons with WCAG AA compliance */}
             <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-3">
               <Link
                 href="/contact"
@@ -61,13 +63,13 @@ export function CTASection({
                 aria-label={"Call Blue Sphere Facilities Management at " + COMPANY_INFO.contact.telephone}
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 text-xs sm:text-sm font-semibold uppercase tracking-wider text-white hover:text-white bg-white/10 hover:bg-white/20 border border-white/20 rounded-full backdrop-blur-sm transition-all"
               >
-                <Phone className="w-4 h-4 text-blue-400" />
+                <Phone className="w-4 h-4 text-sky-300" />
                 <span>{COMPANY_INFO.contact.telephone}</span>
               </a>
             </div>
 
-            {/* Micro Details */}
-            <div className="pt-6 flex flex-wrap items-center justify-center gap-6 text-xs text-slate-400 border-t border-white/10 mt-8">
+            {/* Micro Details with WCAG AA compliant text-slate-300 */}
+            <div className="pt-6 flex flex-wrap items-center justify-center gap-6 text-xs text-slate-300 border-t border-white/10 mt-8">
               <span>Dubai Silicon Oasis Headquarters</span>
               <span>•</span>
               <span>ISO 41001 Aligned Governance</span>

@@ -35,12 +35,12 @@ export function SphereMark({
 
 /**
  * Official Brand Logo Component
- * Incorporates the verified corporate logo image with crisp resolution across light and dark backgrounds.
+ * Incorporates optimized .webp logo with explicit 2x Retina dimensions (180x34).
  */
 export function Logo({
   variant = "dark",
   className = "",
-  imageClassName = "h-11 sm:h-12 lg:h-13 w-auto",
+  imageClassName = "h-8 sm:h-9 w-auto",
 }: LogoProps) {
   const isLight = variant === "light";
 
@@ -48,15 +48,18 @@ export function Logo({
     <Link
       href="/"
       className={`group inline-flex items-center gap-2 transition-opacity hover:opacity-95 ${className}`}
-      aria-label="BLUE SPHERE Facilities Management Home"
+      aria-label="Blue Sphere Facilities Management Home"
     >
       <div className="relative flex items-center">
         <Image
-          src={isLight ? "/logo-horizontal-light.png" : "/logo-horizontal.png"}
+          src={isLight ? "/logo-horizontal-light.webp" : "/logo-horizontal.webp"}
           alt="Blue Sphere Facilities Management FZCO - Dubai UAE"
-          width={631}
-          height={120}
+          width={180}
+          height={34}
           priority
+          fetchPriority="high"
+          loading="eager"
+          decoding="async"
           className={`${imageClassName} object-contain transition-transform duration-250 group-hover:scale-[1.02]`}
         />
       </div>

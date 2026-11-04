@@ -55,7 +55,7 @@ export const SERVICES_DATA: ServiceItem[] = [
       "Standard Operating Procedure (SOP) design and enforcement",
     ],
     icon: "Building",
-    featuredImage: "/images/dubai-commercial-facility-management-hero.jpg",
+    featuredImage: "/images/dubai-commercial-facility-management-hero.webp",
     metaTitle: "Integrated Facility Management Dubai | Blue Sphere IFM",
     metaDescription:
       "Single-point Integrated Facilities Management in Dubai. Total Hard & Soft FM coordination, predictive MEP maintenance, and vendor AMC governance.",
@@ -109,7 +109,7 @@ export const SERVICES_DATA: ServiceItem[] = [
       "Procurement strategy and performance-based contract drafting",
     ],
     icon: "Briefcase",
-    featuredImage: "/images/dubai-fm-advisory-consultancy-boardroom.jpg",
+    featuredImage: "/images/dubai-fm-advisory-consultancy-boardroom.webp",
     metaTitle: "FM Advisory & Consultancy Dubai | Blue Sphere FZCO",
     metaDescription:
       "Strategic FM consultancy in Dubai Silicon Oasis. Asset condition surveys, handover snagging, RERA reserve fund studies, and CAPEX planning.",
@@ -162,7 +162,7 @@ export const SERVICES_DATA: ServiceItem[] = [
       "Shift-handover logs and operational risk mitigation",
     ],
     icon: "Layers",
-    featuredImage: "/images/operational-support-cafm-helpdesk-dubai.jpg",
+    featuredImage: "/images/operational-support-cafm-helpdesk-dubai.webp",
     metaTitle: "Facility Operational Support Dubai | Blue Sphere FZCO",
     metaDescription:
       "Hands-on facility operational support in Dubai. CAFM and CMMS workflow administration, 24/7 helpdesk dispatch, and multi-vendor SLA auditing.",
@@ -216,7 +216,7 @@ export const SERVICES_DATA: ServiceItem[] = [
       "Incident investigation, reporting, and corrective action management",
     ],
     icon: "ShieldAlert",
-    featuredImage: "/images/safety-regulatory-compliance-dcd-dubai.jpg",
+    featuredImage: "/images/safety-regulatory-compliance-dcd-dubai.webp",
     metaTitle: "Safety & Compliance Support Dubai | Blue Sphere FZCO",
     metaDescription:
       "Dubai Civil Defense (DCD) compliance documentation, Dubai Municipality health safety controls, HSE risk assessments, and ISO 45001 readiness.",
@@ -269,7 +269,7 @@ export const SERVICES_DATA: ServiceItem[] = [
       "Utility consumption trend analysis and anomaly detection",
     ],
     icon: "Gauge",
-    featuredImage: "/images/performance-operational-efficiency-ppm-dubai.jpg",
+    featuredImage: "/images/performance-operational-efficiency-ppm-dubai.webp",
     metaTitle: "Facility Performance & PPM Efficiency | Blue Sphere",
     metaDescription:
       "Facility performance and operational efficiency in Dubai. Preventive PPM optimization, vendor KPI scoring, BMS tuning, and OPEX cost reduction.",
@@ -323,7 +323,7 @@ export const SERVICES_DATA: ServiceItem[] = [
       "Annual sustainability reporting and carbon footprint tracking",
     ],
     icon: "Leaf",
-    featuredImage: "/images/sustainability-dewa-energy-efficiency-dubai.jpg",
+    featuredImage: "/images/sustainability-dewa-energy-efficiency-dubai.webp",
     metaTitle: "Facility Sustainability & Value Dubai | Blue Sphere",
     metaDescription:
       "Sustainable facility management in Dubai. DEWA energy and water audits, chiller plant optimization, Al Sa'fat compliance, and asset preservation.",
